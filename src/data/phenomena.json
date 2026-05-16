@@ -930,22 +930,45 @@
     "medical_specialty": "Physical Medicine",
     "quantum_effect": "spin",
     "tier": 2,
-    "tier_justification": "Some magnetic therapies are clinically used through classical mechanisms; weak-field quantum-biological explanations need clearer biomarkers.",
+    "tier_justification": "Cry4 magnetic effects are robust in vitro, but human weak-field therapy remains plausible rather than proven and must cross the mT-to-microtesla sensitivity gap.",
     "headline_parameter": {
-      "name": "Clinical field range",
-      "value": "microtesla to tesla",
-      "uncertainty": "modality dependent",
-      "source_doi": "10.1016/S0140-6736(07)61472-5",
-      "source_year": 2007
+      "name": "Cry4 sensitivity gap",
+      "value": "mT in vitro vs 50 microtesla Earth field",
+      "uncertainty": "amplification model dependent",
+      "source_doi": "10.1038/s41586-021-03618-9",
+      "source_year": 2021
     },
     "key_equation": "E_{Zeeman}=g\\mu_BB",
     "decisive_studies": [
       {
-        "title": "Transcranial magnetic stimulation: a primer",
-        "authors": "Hallett",
-        "year": 2007,
-        "doi": "10.1016/S0140-6736(07)61472-5",
-        "finding": "Separates established electromagnetic neuromodulation from more speculative spin-biochemical claims."
+        "title": "Magnetic sensitivity of cryptochrome 4 from a migratory songbird",
+        "authors": "Xu et al.",
+        "year": 2021,
+        "doi": "10.1038/s41586-021-03618-9",
+        "finding": "Shows magnetically sensitive European-robin Cry4 photochemistry in vitro through sequential flavin-tryptophan radical pairs."
+      },
+      {
+        "title": "Cryptochrome magnetoreception: four tryptophans could be better than three",
+        "authors": "Wong, Wei, Mouritsen, Solov'yov, and Hore",
+        "year": 2021,
+        "doi": "10.1098/rsif.2021.0601",
+        "finding": "Explains how a fourth tryptophan can extend kinetically asymmetric radical-pair signaling."
+      },
+      {
+        "title": "Driven spin dynamics enhances cryptochrome magnetoreception",
+        "authors": "Mueller and Ahmad",
+        "year": 2023,
+        "doi": "10.1021/acs.jpclett.2c02840",
+        "finding": "Proposes driven radical motion as a sensitivity-amplification route toward live quantum sensing."
+      }
+    ],
+    "contradicting_evidence": [
+      {
+        "title": "Magnetoreception and the ruling hypothesis",
+        "authors": "Vortman, Fitak, and Natan",
+        "year": 2025,
+        "doi": "10.1242/jeb.250252",
+        "finding": "Warns that cryptochrome radical-pair enthusiasm can exceed what the behavioral and in-vivo evidence proves."
       }
     ],
     "clinical_translation": {
@@ -963,22 +986,38 @@
     "medical_specialty": "Physical Medicine",
     "quantum_effect": "coherence",
     "tier": 2,
-    "tier_justification": "Photobiomodulation has growing clinical literature, while quantum-level mechanisms in respiratory chromophores remain under active testing.",
+    "tier_justification": "Photobiomodulation has clinical support, but cytochrome c oxidase is not the only viable chromophore and the mechanism remains mixed.",
     "headline_parameter": {
-      "name": "Near-infrared window",
-      "value": "650 to 950 nm",
+      "name": "Human 1064 nm response",
+      "value": "oxidized CCO and oxygenation increase",
       "uncertainty": "tissue and dose dependent",
-      "source_doi": "10.1039/C5PP00170E",
+      "source_doi": "10.1038/srep30540",
       "source_year": 2016
     },
     "key_equation": "D=\\Phi_{abs}E_{light}",
     "decisive_studies": [
       {
-        "title": "Mechanisms and applications of the anti-inflammatory effects of photobiomodulation",
-        "authors": "Hamblin",
-        "year": 2017,
-        "doi": "10.1038/s41598-017-07525-w",
-        "finding": "Surveys clinical and cellular evidence while identifying dose and mechanism uncertainties."
+        "title": "Photobiomodulation increases oxidized cytochrome c oxidase in vivo",
+        "authors": "Wang et al.",
+        "year": 2016,
+        "doi": "10.1038/srep30540",
+        "finding": "1064 nm laser exposure increased oxidized CCO concentration and tissue oxygenation in human forearm measurements."
+      },
+      {
+        "title": "Photobiomodulation, photomedicine and photobiology",
+        "authors": "Hamblin and Liebert",
+        "year": 2020,
+        "doi": "10.1089/photob.2020.4853",
+        "finding": "Reviews clinical and mechanistic PBM evidence across mitochondrial, inflammatory, and vascular endpoints."
+      }
+    ],
+    "contradicting_evidence": [
+      {
+        "title": "Photobiomodulation can act without cytochrome c oxidase",
+        "authors": "Lima et al.",
+        "year": 2019,
+        "doi": "10.1016/j.jphotobiol.2019.03.015",
+        "finding": "660 nm PBM enhanced proliferation in cells engineered to lack cytochrome c oxidase, showing CCO is not strictly required."
       }
     ],
     "clinical_translation": {
@@ -992,32 +1031,46 @@
   {
     "slug": "cardiology",
     "section": "§M18",
-    "name": "Cardiac redox tunneling and arrhythmia stress",
+    "name": "Cardiology: quantum sensing and cardiac mitochondria",
     "medical_specialty": "Cardiology",
     "quantum_effect": "tunneling",
-    "tier": 2,
-    "tier_justification": "Electron-transfer physics is robust, but disease-specific cardiac endpoints require multi-scale validation.",
+    "tier": 1,
+    "tier_justification": "Cardiac electron-transfer physics and quantum biomagnetic sensing are established, with OPM-MCG and mitochondrial tunneling now clinically relevant.",
     "headline_parameter": {
-      "name": "Mitochondrial ROS burst time",
-      "value": "seconds to minutes",
-      "uncertainty": "model dependent",
-      "source_doi": "10.1161/CIRCRESAHA.111.255216",
-      "source_year": 2012
+      "name": "Heart magnetic field at chest",
+      "value": "50 to 100 pT",
+      "uncertainty": "subject and sensor geometry dependent",
+      "source_doi": "10.1016/j.heliyon.2024.e29092",
+      "source_year": 2024
     },
     "key_equation": "J_{ROS}=f(k_{ET},\\Delta\\psi_m,[O_2])",
     "decisive_studies": [
       {
-        "title": "Mitochondrial oxidative stress in cardiac disease",
-        "authors": "Murphy",
-        "year": 2009,
-        "doi": "10.1161/CIRCRESAHA.108.189720",
-        "finding": "Links electron leak and oxidative stress to cardiac pathology."
+        "title": "Vector magnetocardiography using compact optically-pumped magnetometers",
+        "authors": "Su et al.",
+        "year": 2024,
+        "doi": "10.1016/j.heliyon.2024.e29092",
+        "finding": "Demonstrates compact OPM-MCG cardiac magnetic-field mapping with room-temperature sensors."
+      },
+      {
+        "title": "Optical magnetic detection of single-neuron action potentials using quantum defects in diamond",
+        "authors": "Barry et al.",
+        "year": 2016,
+        "doi": "10.1073/pnas.1601513113",
+        "finding": "Shows NV-diamond biomagnetism can detect action-potential magnetic fields at prototype sensitivity."
+      },
+      {
+        "title": "Sensitivity optimization for NV-diamond magnetometry",
+        "authors": "Barry et al.",
+        "year": 2020,
+        "doi": "10.1103/RevModPhys.92.015004",
+        "finding": "Reviews the quantum-sensing roadmap for NV-diamond biomagnetic applications."
       }
     ],
     "clinical_translation": {
-      "status": "preclinical",
+      "status": "trial",
       "indications": ["heart failure", "ischemia-reperfusion injury", "arrhythmia"],
-      "timeline": "mid-term"
+      "timeline": "near-term"
     },
     "computational_methods": ["redox network modeling", "mitochondrial energetics", "Marcus rates"],
     "related_phenomena": ["mitochondrial", "rpm-ros"]
@@ -1029,22 +1082,29 @@
     "medical_specialty": "Immunology",
     "quantum_effect": "spin",
     "tier": 2,
-    "tier_justification": "Immune redox biology is central to inflammation, but spin-selective control points are mostly inferred.",
+    "tier_justification": "Immune redox biology is central to inflammation, and Mg-25 isotope and weak-field results make spin-sensitive immune chemistry plausible but preclinical.",
     "headline_parameter": {
-      "name": "NADPH oxidase electron flux",
-      "value": "cell-state dependent",
-      "uncertainty": "high",
-      "source_doi": "10.1038/nri2925",
-      "source_year": 2011
+      "name": "25Mg nuclear spin",
+      "value": "I = 5/2 vs 24Mg/26Mg I = 0",
+      "uncertainty": "enzyme-system dependent",
+      "source_doi": "10.1021/jp308727w",
+      "source_year": 2013
     },
     "key_equation": "O_2+e^-\\rightarrow O_2^{\\bullet-}",
     "decisive_studies": [
       {
-        "title": "Reactive oxygen species in inflammation",
-        "authors": "Nathan and Cunningham-Bussel",
+        "title": "Mass-Independent Isotope Effects",
+        "authors": "Buchachenko",
         "year": 2013,
-        "doi": "10.1038/nri3422",
-        "finding": "Anchors ROS as a medical immune-signaling axis that spin chemistry may modulate."
+        "doi": "10.1021/jp308727w",
+        "finding": "Reviews magnetic isotope effects, including magnesium isotope effects in biochemical electron-transfer chemistry."
+      },
+      {
+        "title": "Magnetic field inhibits isolated lymphocytes' proliferative response to mitogen stimulation",
+        "authors": "Roman, Zyss, and Nalepa",
+        "year": 2005,
+        "doi": "10.1002/bem.20066",
+        "finding": "Reports pulsed magnetic-field effects on immune-cell proliferation."
       }
     ],
     "clinical_translation": {
@@ -1064,20 +1124,34 @@
     "tier": 1,
     "tier_justification": "MRI, magnetic resonance, diamond magnetometry, and optical sensing provide direct diagnostic wins from quantum measurement physics.",
     "headline_parameter": {
-      "name": "MRI clinical field",
-      "value": "1.5 to 7 T",
-      "uncertainty": "scanner dependent",
-      "source_doi": "10.1038/nature07233",
-      "source_year": 2008
+      "name": "Portable OPM-MEG sensitivity",
+      "value": "less than 15 fT/sqrt(Hz)",
+      "uncertainty": "platform and environment dependent",
+      "source_doi": "10.1162/imag_a_00283",
+      "source_year": 2024
     },
     "key_equation": "\\omega_0=\\gamma B_0",
     "decisive_studies": [
       {
-        "title": "Nanoscale magnetic sensing with an individual electronic spin in diamond",
-        "authors": "Balasubramanian et al.",
-        "year": 2008,
-        "doi": "10.1038/nature07278",
-        "finding": "Shows how a single quantum spin can function as a sensitive magnetic sensor."
+        "title": "Moving magnetoencephalography towards real-world applications with a wearable system",
+        "authors": "Boto et al.",
+        "year": 2018,
+        "doi": "10.1038/nature26147",
+        "finding": "Demonstrates wearable OPM-MEG as a practical alternative to fixed cryogenic MEG systems."
+      },
+      {
+        "title": "A novel, robust, and portable platform for magnetoencephalography using optically pumped magnetometers",
+        "authors": "Schofield et al.",
+        "year": 2024,
+        "doi": "10.1162/imag_a_00283",
+        "finding": "Reports a portable clinical OPM-MEG platform with sub-15 fT/sqrt(Hz)-class sensors."
+      },
+      {
+        "title": "Evaluating OPMs in focal epilepsy diagnosis and presurgical workup",
+        "authors": "Sequeiros and Hamandi",
+        "year": 2024,
+        "doi": "10.1007/s00415-024-12196-5",
+        "finding": "Frames OPM-MEG clinical translation for focal epilepsy."
       }
     ],
     "clinical_translation": {
@@ -1141,14 +1215,14 @@
     "name": "Protein misfolding and quantum vibrational claims",
     "medical_specialty": "Protein Medicine",
     "quantum_effect": "coherence",
-    "tier": 3,
-    "tier_justification": "Protein energy landscapes are central to disease, but coherent vibrational or superradiant disease mechanisms remain speculative.",
+    "tier": 2,
+    "tier_justification": "Oxidative-stress coupling and isotope-optimized tracers are plausible medical links, while coherent biophoton disease mechanisms remain weakly replicated.",
     "headline_parameter": {
-      "name": "Amyloid nucleation lag",
-      "value": "hours to days",
-      "uncertainty": "condition dependent",
-      "source_doi": "10.1038/nature08989",
-      "source_year": 2010
+      "name": "Deuterated PET tracer handle",
+      "value": "d3 MODAG analog",
+      "uncertainty": "tracer and disease-stage dependent",
+      "source_doi": "10.1007/s00259-020-05133-x",
+      "source_year": 2021
     },
     "key_equation": "J\\propto e^{-\\Delta G^*/k_BT}",
     "decisive_studies": [
@@ -1158,11 +1232,18 @@
         "year": 2014,
         "doi": "10.1038/nrm3810",
         "finding": "Sets the classical kinetic landscape that quantum vibrational hypotheses must improve."
+      },
+      {
+        "title": "Characterization of MODAG tracers for alpha-synuclein aggregate imaging",
+        "authors": "Kuebler et al.",
+        "year": 2021,
+        "doi": "10.1007/s00259-020-05133-x",
+        "finding": "Uses a deuterated alpha-synuclein PET-tracer analog as a direct medical KIE optimization strategy."
       }
     ],
     "clinical_translation": {
-      "status": "theoretical",
-      "indications": ["Alzheimer disease", "Parkinson disease", "systemic amyloidosis"],
+      "status": "preclinical",
+      "indications": ["Alzheimer disease", "Parkinson disease", "ALS", "Lewy-body imaging"],
       "timeline": "long-term"
     },
     "computational_methods": ["energy landscape modeling", "normal modes", "spectral density analysis"],
@@ -1177,20 +1258,27 @@
     "tier": 2,
     "tier_justification": "Mitochondrial electron transfer and isotope effects are real, but anti-aging translation is broad and underdetermined.",
     "headline_parameter": {
-      "name": "Electron leak fraction",
-      "value": "0.1% to 2%",
+      "name": "Mitochondrial electron leak fraction",
+      "value": "about 0.1% to 2%",
       "uncertainty": "tissue and state dependent",
-      "source_doi": "10.1016/j.cell.2013.05.039",
-      "source_year": 2013
+      "source_doi": "10.1042/BJ20081386",
+      "source_year": 2009
     },
     "key_equation": "\\frac{dD}{dt}=k_{ROS}-k_{repair}",
     "decisive_studies": [
+      {
+        "title": "How mitochondria produce reactive oxygen species",
+        "authors": "Murphy",
+        "year": 2009,
+        "doi": "10.1042/BJ20081386",
+        "finding": "Anchors mitochondrial electron leak as a chemically specific source of aging-relevant ROS."
+      },
       {
         "title": "The hallmarks of aging",
         "authors": "Lopez-Otin et al.",
         "year": 2013,
         "doi": "10.1016/j.cell.2013.05.039",
-        "finding": "Frames mitochondrial dysfunction and genomic instability as aging mechanisms."
+        "finding": "Frames mitochondrial dysfunction and genomic instability as organism-scale aging mechanisms."
       }
     ],
     "clinical_translation": {
@@ -1208,22 +1296,22 @@
     "medical_specialty": "Infectious Disease",
     "quantum_effect": "spin",
     "tier": 2,
-    "tier_justification": "Photodynamic and redox antimicrobial mechanisms are supported, while specific spin-selective control remains preclinical.",
+    "tier_justification": "Antimicrobial PDT is supported by singlet-oxygen photochemistry, while magnetic antibacterial mechanisms remain modest and preclinical.",
     "headline_parameter": {
       "name": "Antimicrobial PDT log reduction",
       "value": "1 to 6 logs",
       "uncertainty": "organism and light-dose dependent",
-      "source_doi": "10.1111/j.1751-1097.2004.tb00055.x",
-      "source_year": 2004
+      "source_doi": "10.1080/1040841X.2018.1467876",
+      "source_year": 2018
     },
     "key_equation": "N(t)=N_0e^{-k_{ROS}t}",
     "decisive_studies": [
       {
-        "title": "Antimicrobial photodynamic therapy",
-        "authors": "Hamblin and Hasan",
-        "year": 2004,
-        "doi": "10.1111/j.1751-1097.2004.tb00055.x",
-        "finding": "Shows how photosensitized ROS can kill bacteria, fungi, and viruses."
+        "title": "Antimicrobial photodynamic therapy: what we know and what we don't",
+        "authors": "Cieplik et al.",
+        "year": 2018,
+        "doi": "10.1080/1040841X.2018.1467876",
+        "finding": "Reviews aPDT photochemistry, resistance issues, and translation for bacteria, fungi, and biofilms."
       }
     ],
     "clinical_translation": {

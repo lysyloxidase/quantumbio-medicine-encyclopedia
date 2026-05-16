@@ -481,6 +481,25 @@ html[data-specialty-filter="Infectious Disease"] .specialty-content:not([data-sp
   color: var(--slate-300);
 }
 
+.table-sort-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  border: 0;
+  background: transparent;
+  color: #f8fafc;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 850;
+  padding: 0;
+  text-transform: inherit;
+}
+
+.table-sort-button svg {
+  width: 15px;
+  height: 15px;
+}
+
 .citation {
   position: relative;
   display: inline-flex;

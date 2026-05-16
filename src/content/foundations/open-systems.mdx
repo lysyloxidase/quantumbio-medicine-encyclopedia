@@ -1,0 +1,27 @@
+## Lindblad Dynamics
+
+Biomolecular quantum systems are never isolated. A minimal Markovian open-system model uses the Lindblad master equation:
+
+```math
+\frac{d\rho}{dt}=-\frac{i}{\hbar}[H,\rho]+\sum_k\left(L_k\rho L_k^\dagger-\frac{1}{2}\{L_k^\dagger L_k,\rho\}\right)
+```
+
+For radical pairs, a useful Hamiltonian is:
+
+```math
+H_{RP}=\sum_i\left[g_i\mu_B\mathbf{B}\cdot\mathbf{S}_i+\sum_n\mathbf{S}_i\cdot\mathbf{A}_{i,n}\cdot\mathbf{I}_n\right]+J(\mathbf{S}_A\cdot\mathbf{S}_B)+\mathbf{S}_A\cdot\mathbf{D}\cdot\mathbf{S}_B
+```
+
+Recombination is then modeled with Haberkorn or Jones-Hore operators, depending on how measurement back-action and population loss are represented.
+
+<ClinicalRelevanceBox title="DNA proton tunneling" indications={["cancer mutagenesis", "polymerase errors"]}>
+  Slocombe and co-workers used open-system formalism to model DNA proton transfer under biological environmental coupling. Medical application: [DNA tunneling](/applications/oncology/dna-tunneling).
+</ClinicalRelevanceBox>
+
+<ClinicalRelevanceBox title="RPM medical modeling" indications={["ROS modulation", "magnetic-field therapies"]}>
+  Radical-pair medical models require open-system spin dynamics because recombination, hyperfine coupling, and dephasing all compete. Medical application: [radical-pair ROS](/applications/oncology/rpm-ros).
+</ClinicalRelevanceBox>
+
+<ClinicalRelevanceBox title="Posner spin dynamics" indications={["lithium isotope hypotheses", "neural spin models"]}>
+  Posner molecule hypotheses live or die by open-system nuclear-spin protection and chemical stability. Medical application: [lithium Posner hypothesis](/applications/neurology/lithium-posner).
+</ClinicalRelevanceBox>

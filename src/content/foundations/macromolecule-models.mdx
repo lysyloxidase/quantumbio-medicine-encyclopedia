@@ -1,0 +1,13 @@
+## Choosing The Right Model Scale
+
+Medicine-facing quantum biology is usually a hybrid modeling problem: the clinically relevant endpoint is large, but the decisive event may be an electron transfer, proton hop, spin transition, or photochemical crossing.
+
+The method table below follows the practical rule for this encyclopedia: use the smallest quantum model that still contains the decisive degree of freedom, then connect it to explicit biological and medical observables.
+
+<ClinicalRelevanceBox title="Drug and enzyme mechanisms" indications={["P450 metabolism", "drug design", "polymerase fidelity"]}>
+  QM/MM, DFT, and path-integral methods are most useful when isotope effects, reaction barriers, or binding energies can be compared with measured pharmacology. Medical applications: [CYP450 tunneling](/applications/pharmacology/cyp450-tunneling), [deuterated drugs](/applications/pharmacology/deuterated-drugs), and [quantum drug design](/applications/pharmacology/quantum-drug-design).
+</ClinicalRelevanceBox>
+
+<ClinicalRelevanceBox title="Photomedicine and diagnostics" indications={["PDT", "rhodopsin", "molecular imaging"]}>
+  TDDFT, CASSCF/CASPT2, and surface hopping are most relevant when excited-state surfaces, spectra, and nonadiabatic pathways control outcome. Medical applications: [PDT](/applications/oncology/pdt) and [rhodopsin CI](/applications/ophthalmology/rhodopsin-ci).
+</ClinicalRelevanceBox>

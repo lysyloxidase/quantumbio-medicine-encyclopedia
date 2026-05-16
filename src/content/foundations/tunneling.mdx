@@ -1,5 +1,27 @@
-The WKB approximation gives a compact way to estimate when a light particle can cross a barrier that is classically forbidden. In medicine-facing quantum biology, proton and electron tunneling are most useful when they connect a measured isotope effect, a structural barrier, and a testable biological endpoint.
+## WKB Approximation
 
-<ClinicalRelevanceBox title="Medical application" indications={["enzyme pharmacology", "DNA lesion chemistry", "mitochondrial electron transfer"]}>
-  Tunneling claims become clinically useful only when barrier geometry, isotope dependence, and cellular phenotype are measured together.
+The WKB approximation estimates transmission through a classically forbidden barrier:
+
+```math
+T \approx \exp\left[-\frac{2}{\hbar}\int_{x_1}^{x_2}\sqrt{2m(V(x)-E)}\,dx\right]
+```
+
+Because the exponent scales with `sqrt(m)`, hydrogen and deuterium tunnel at radically different rates. The kinetic isotope effect, `KIE = k_H/k_D`, is therefore the principal experimental fingerprint of quantum tunneling in biology and pharmacology.
+
+Semi-classical zero-point energy alone usually bounds `k_H/k_D` near 7 at 298 K. Observed KIEs above that range, especially values from 8 to 80, require tunneling or a tunneling-dominated correction to classical transition-state theory.
+
+<ClinicalRelevanceBox title="Proton tunneling in DNA" indications={["cancer mutagenesis", "polymerase fidelity"]}>
+  Proton tunneling can populate rare tautomeric base-pair forms that are misread during replication. Slocombe, Al-Khalili, and Sacchi modeled this as an open quantum system in Commun Phys 5:109 (2022), DOI <Citation doi="10.1038/s42005-022-00881-8" label="10.1038/s42005-022-00881-8" />. Medical application: [DNA tunneling and cancer mutagenesis](/applications/oncology/dna-tunneling).
+</ClinicalRelevanceBox>
+
+<ClinicalRelevanceBox title="Hydrogen tunneling in CYP450" indications={["drug metabolism", "metabolic stability"]}>
+  CYP450 hydrogen abstraction can show large primary deuterium isotope effects, making tunneling relevant to drug clearance and deuterated medicinal chemistry. Guengerich surveys these methods in Methods Enzymol 596:217 (2017), DOI <Citation doi="10.1016/bs.mie.2017.06.036" label="10.1016/bs.mie.2017.06.036" />. Medical application: [CYP450 tunneling](/applications/pharmacology/cyp450-tunneling).
+</ClinicalRelevanceBox>
+
+<ClinicalRelevanceBox title="PCET in the respiratory chain" indications={["mitochondrial disease", "ischemia-reperfusion injury"]}>
+  Proton-coupled electron transfer links tunneling, reorganization energy, and redox leak in respiratory proteins. Medical application: [mitochondrial electron transfer](/applications/mitochondrial).
+</ClinicalRelevanceBox>
+
+<ClinicalRelevanceBox title="Nuclear resonance tunneling" indications={["BNCT", "radiation oncology"]}>
+  The 10B(n,alpha)7Li thermal capture cross-section is about 3837 barns and is determined by quantum resonance theory. Medical application: [boron neutron capture therapy](/applications/oncology/bnct).
 </ClinicalRelevanceBox>

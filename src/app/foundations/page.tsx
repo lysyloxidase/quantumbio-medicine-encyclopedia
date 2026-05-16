@@ -11,7 +11,7 @@ export default function FoundationsPage() {
       <header className="article-header">
         <p className="eyebrow">Part I</p>
         <h1>Foundations</h1>
-        <p className="lede">Core mechanisms and constraints used across the medicine-facing encyclopedia.</p>
+        <p className="lede">Six quantum-mechanical concepts, macromolecule-scale modeling methods, and decoherence constraints used across the medicine-facing encyclopedia.</p>
       </header>
       <div className="article-panel">
         <section className="grid two">

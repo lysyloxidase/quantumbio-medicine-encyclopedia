@@ -445,23 +445,44 @@
     "name": "Microtubule quantum models and anesthesia",
     "medical_specialty": "Neurology",
     "quantum_effect": "coherence",
-    "tier": 3,
-    "tier_justification": "Anesthetic sensitivity is real, but quantum-coherent microtubule mechanisms remain speculative and face decoherence objections.",
+    "tier": 2,
+    "tier_justification": "Orch-OR consciousness claims remain speculative, but 2023-2025 microtubule transport, superradiance, and epothilone-B anesthesia data make the anesthesia substrate question experimentally plausible.",
     "headline_parameter": {
-      "name": "Tubulin coherence time",
-      "value": "not directly measured in vivo",
-      "uncertainty": "high",
-      "source_doi": "10.1016/j.plrev.2013.08.002",
-      "source_year": 2014
+      "name": "Microtubule energy migration length",
+      "value": "6.6 nm",
+      "uncertainty": "about 0.1 nm in assay",
+      "source_doi": "10.1021/acscentsci.2c01114",
+      "source_year": 2023
     },
     "key_equation": "\\tau\\approx\\hbar/E_G",
     "decisive_studies": [
       {
-        "title": "Consciousness in the universe: A review of the Orch OR theory",
-        "authors": "Hameroff and Penrose",
-        "year": 2014,
-        "doi": "10.1016/j.plrev.2013.08.002",
-        "finding": "States the testable microtubule-anesthesia claims and their proposed quantum-gravity link."
+        "title": "Electronic energy migration in microtubules",
+        "authors": "Kalra et al.",
+        "year": 2023,
+        "doi": "10.1021/acscentsci.2c01114",
+        "finding": "Measured microtubule energy migration around 6.6 nm and showed anesthetics dampen the transport."
+      },
+      {
+        "title": "Ultraviolet superradiance from mega-networks of tryptophan",
+        "authors": "Babcock et al.",
+        "year": 2024,
+        "doi": "10.1021/acs.jpcb.3c07936",
+        "finding": "Theory and experiment support collective UV emission from more than 100000 tryptophan transition dipoles in microtubule architectures."
+      },
+      {
+        "title": "Microtubule-stabilizer epothilone B delays anesthetic-induced unconsciousness in rats",
+        "authors": "Khan, Marsh, Galvez, and Wiest",
+        "year": 2024,
+        "doi": "10.1523/ENEURO.0291-24.2024",
+        "finding": "Epothilone B delayed loss of righting reflex under 4% isoflurane, providing a causal in-vivo tier-upgrade driver."
+      },
+      {
+        "title": "A quantum microtubule substrate of consciousness is experimentally supported",
+        "authors": "Wiest",
+        "year": 2025,
+        "doi": "10.1093/nc/niaf011",
+        "finding": "Reviews microtubule evidence and argues it addresses binding and epiphenomenalism objections."
       }
     ],
     "contradicting_evidence": [
@@ -487,29 +508,43 @@
     "name": "Lithium isotope effects and Posner molecules",
     "medical_specialty": "Neurology",
     "quantum_effect": "spin",
-    "tier": 3,
-    "tier_justification": "The proposal is experimentally intriguing but lacks direct demonstration of Posner-mediated neural spin effects.",
+    "tier": 2,
+    "tier_justification": "Lithium isotope behavior and calcium-phosphate aggregation now have direct spin-sensitive anchors, while Posner-mediated neural pharmacology remains unproven.",
     "headline_parameter": {
       "name": "Lithium nuclear spin difference",
-      "value": "I=1 for Li-6, I=3/2 for Li-7",
-      "uncertainty": "mechanistic relevance unproven",
-      "source_doi": "10.1002/anie.201501080",
-      "source_year": 2015
+      "value": "I=1 for Li-6; I=3/2 for Li-7",
+      "uncertainty": "neural relevance unproven",
+      "source_doi": "10.1073/pnas.2423211122",
+      "source_year": 2025
     },
     "key_equation": "\\hat{H}_{hf}=\\mathbf{S}\\cdot\\mathbf{A}\\cdot\\mathbf{I}",
     "decisive_studies": [
       {
-        "title": "Posner molecules: from atomic structure to nuclear spins",
+        "title": "Quantum cognition: the possibility of processing with nuclear spins in the brain",
         "authors": "Fisher",
         "year": 2015,
-        "doi": "10.1002/anie.201501080",
-        "finding": "Introduces the nuclear-spin protection hypothesis for calcium phosphate clusters."
+        "doi": "10.1016/j.aop.2015.08.020",
+        "finding": "Introduces the Posner-molecule model for protected 31P nuclear spins and lithium isotope perturbation."
+      },
+      {
+        "title": "Entangled radicals may explain lithium effects on hyperactivity",
+        "authors": "Zadeh-Haghighi and Simon",
+        "year": 2021,
+        "doi": "10.1038/s41598-021-91388-9",
+        "finding": "A radical-pair model reproduces lithium isotope asymmetry and predicts magnetic-field dependence."
+      },
+      {
+        "title": "Evidence for a possible quantum effect on lithium-doped amorphous calcium phosphate",
+        "authors": "Straub et al.",
+        "year": 2025,
+        "doi": "10.1073/pnas.2423211122",
+        "finding": "Observed differential 6Li and 7Li effects on calcium-phosphate aggregation in simulated body fluids."
       }
     ],
     "clinical_translation": {
-      "status": "theoretical",
+      "status": "preclinical",
       "indications": ["bipolar disorder"],
-      "timeline": "long-term"
+      "timeline": "mid-term"
     },
     "computational_methods": ["nuclear spin dynamics", "cluster thermodynamics", "isotope effect modeling"],
     "related_phenomena": ["entanglement", "consciousness", "neurotransmitters"]
@@ -520,23 +555,30 @@
     "name": "Quantum theories of consciousness",
     "medical_specialty": "Neurology",
     "quantum_effect": "entanglement",
-    "tier": 3,
-    "tier_justification": "Clinical neuroscience does not require quantum consciousness models today; falsifiable bridges to measurable biomarkers are the key missing piece.",
+    "tier": 2,
+    "tier_justification": "Recent microtubule and isotope data have strengthened academic plausibility, but all consciousness frameworks remain speculative and clinically unvalidated.",
     "headline_parameter": {
       "name": "Direct quantum neural biomarker",
       "value": "none validated",
       "uncertainty": "high",
-      "source_doi": "10.1103/PhysRevE.61.4194",
-      "source_year": 2000
+      "source_doi": "10.1088/2399-6528/ac94be",
+      "source_year": 2022
     },
     "key_equation": "I(X;Y)=\\sum p(x,y)\\log\\frac{p(x,y)}{p(x)p(y)}",
     "decisive_studies": [
       {
-        "title": "Importance of quantum decoherence in brain processes",
-        "authors": "Tegmark",
-        "year": 2000,
-        "doi": "10.1103/PhysRevE.61.4194",
-        "finding": "Frames quantitative decoherence constraints for brain-scale quantum hypotheses."
+        "title": "Microtubule-stabilizer epothilone B delays anesthetic-induced unconsciousness in rats",
+        "authors": "Khan, Marsh, Galvez, and Wiest",
+        "year": 2024,
+        "doi": "10.1523/ENEURO.0291-24.2024",
+        "finding": "Provides an in-vivo anesthetic anchor for microtubule-consciousness models without proving consciousness is quantum."
+      },
+      {
+        "title": "Experimental indications of non-classical brain functions",
+        "authors": "Kerskens and Lopez Perez",
+        "year": 2022,
+        "doi": "10.1088/2399-6528/ac94be",
+        "finding": "MRI-based entanglement-witness interpretation remains controversial and needs independent replication."
       }
     ],
     "clinical_translation": {
@@ -553,23 +595,23 @@
     "name": "Tryptophan networks and superradiance",
     "medical_specialty": "Neurology",
     "quantum_effect": "coherence",
-    "tier": 3,
-    "tier_justification": "Collective optical effects in protein aromatics are plausible, but neural relevance and disease linkage are early-stage.",
+    "tier": 2,
+    "tier_justification": "Microtubule tryptophan superradiance is now supported by theory and experiment, while disease relevance remains early-stage.",
     "headline_parameter": {
       "name": "Collective radiative enhancement",
-      "value": "model-dependent",
-      "uncertainty": "high",
-      "source_doi": "10.1063/1.4897210",
-      "source_year": 2014
+      "value": ">10^5 dipoles",
+      "uncertainty": "architecture and disorder dependent",
+      "source_doi": "10.1021/acs.jpcb.3c07936",
+      "source_year": 2024
     },
     "key_equation": "\\Gamma_N\\approx N\\Gamma_1",
     "decisive_studies": [
       {
-        "title": "Superradiance and exciton delocalization in molecular aggregates",
-        "authors": "Scholes",
-        "year": 2010,
-        "doi": "10.1021/jz100070w",
-        "finding": "Provides the aggregate photophysics used to evaluate protein aromatic networks."
+        "title": "Ultraviolet superradiance from mega-networks of tryptophan",
+        "authors": "Babcock et al.",
+        "year": 2024,
+        "doi": "10.1021/acs.jpcb.3c07936",
+        "finding": "Predicts and experimentally supports bright and dark collective UV states across microtubule tryptophan networks."
       }
     ],
     "clinical_translation": {
@@ -587,22 +629,29 @@
     "medical_specialty": "Neurology",
     "quantum_effect": "spin",
     "tier": 2,
-    "tier_justification": "Clinical magnetic stimulation is established, but quantum-spin contributions to weak-field EEG effects remain unresolved.",
+    "tier_justification": "Weak-field neural effects have reproducible anchors and radical-pair models, while clinical magnetic therapies are still dominated by classical electromagnetic mechanisms.",
     "headline_parameter": {
-      "name": "TMS pulse field",
-      "value": "1 to 2 T",
-      "uncertainty": "coil and tissue dependent",
-      "source_doi": "10.1016/S0140-6736(07)61472-5",
-      "source_year": 2007
+      "name": "Geomagnetic EEG stimulus scale",
+      "value": "Earth-field rotations",
+      "uncertainty": "subset response and mechanism unresolved",
+      "source_doi": "10.1523/ENEURO.0483-18.2019",
+      "source_year": 2019
     },
     "key_equation": "\\nabla\\times\\mathbf{E}=-\\partial\\mathbf{B}/\\partial t",
     "decisive_studies": [
       {
-        "title": "Transcranial magnetic stimulation: a primer",
-        "authors": "Hallett",
-        "year": 2007,
-        "doi": "10.1016/S0140-6736(07)61472-5",
-        "finding": "Defines the classical electromagnetic foundation against which quantum-spin claims must add value."
+        "title": "Radical pairs may explain hypomagnetic field effects on neurogenesis",
+        "authors": "Rishabh, Zadeh-Haghighi, Salahub, and Simon",
+        "year": 2022,
+        "doi": "10.1371/journal.pcbi.1010198",
+        "finding": "FAD/O2 radical-pair dynamics can reproduce hypomagnetic impairment of adult hippocampal neurogenesis."
+      },
+      {
+        "title": "Transduction of the geomagnetic field as evidenced from alpha-band activity",
+        "authors": "Wang and Kirschvink",
+        "year": 2019,
+        "doi": "10.1523/ENEURO.0483-18.2019",
+        "finding": "Reported reproducible alpha-band EEG suppression under geomagnetic field rotations in a subset of humans."
       }
     ],
     "clinical_translation": {
@@ -619,12 +668,12 @@
     "name": "Quantum effects in neurotransmitter binding",
     "medical_specialty": "Neurology",
     "quantum_effect": "tunneling",
-    "tier": 2,
-    "tier_justification": "Quantum chemistry is essential for binding energetics, but receptor-scale pharmacology is usually explainable without exotic quantum dynamics.",
+    "tier": 1,
+    "tier_justification": "Standard quantum chemistry is robust for receptor binding, while receptor-scale coherence and resonance-recognition claims remain speculative.",
     "headline_parameter": {
-      "name": "Hydrogen-bond energy",
-      "value": "1 to 10 kcal/mol",
-      "uncertainty": "local dielectric dependent",
+      "name": "NQE binding-energy shift",
+      "value": "0.5 to 1 kcal/mol",
+      "uncertainty": "receptor-water-network dependent",
       "source_doi": "10.1021/cr0500515",
       "source_year": 2006
     },
@@ -636,6 +685,13 @@
         "year": 2011,
         "doi": "10.1038/nature10361",
         "finding": "Shows how receptor conformational ensembles dominate neurotransmitter signaling."
+      },
+      {
+        "title": "Hydrogen tunnelling in enzyme catalysis",
+        "authors": "Klinman and Kohen",
+        "year": 2013,
+        "doi": "10.1146/annurev-biochem-051710-133623",
+        "finding": "Defines the boundary between ordinary nuclear quantum effects and stronger tunneling claims in biological chemistry."
       }
     ],
     "clinical_translation": {

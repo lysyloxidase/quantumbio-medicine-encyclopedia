@@ -1,0 +1,31 @@
+## Mechanism
+
+Respiratory-chain electron transfer is a chain of short quantum tunneling hops between redox cofactors. Each roughly nanometer-scale step can be described by Marcus theory:
+
+```math
+k_{ET}=\frac{2\pi}{\hbar}|H_{DA}|^2\frac{1}{\sqrt{4\pi\lambda k_BT}}\exp\left[-\frac{(\Delta G^\circ+\lambda)^2}{4\lambda k_BT}\right]
+```
+
+The electronic coupling follows an exponential distance rule, `|H_DA|^2 proportional to exp(-beta r)`, with `beta` around `1.4 A^-1` in proteins.
+
+<ClinicalRelevanceBox title="Mitochondrial medicine" indications={["Leigh syndrome", "MELAS", "LHON", "Friedreich ataxia cardiomyopathy"]}>
+  Many mitochondrial disorders become clinically visible when one electron-transfer step loses its place in the Marcus-rate hierarchy, raising electron leak or throttling ATP production.
+</ClinicalRelevanceBox>
+
+## Respiratory-Chain Cofactor Chains
+
+- Complex I: FMN to FeS clusters N1a through N6b and N2.
+- Complex III: cytochromes b and c.
+- Complex IV: CuA, heme a, heme a3, and CuB.
+
+Page, Moser, Chen, and Dutton established the practical distance ruler for biological electron tunneling: `log10 kmax = 13 - 0.6(r - 3.6)`. DOI <Citation doi="10.1038/46972" label="10.1038/46972" />.
+
+Beratan, Onuchic, and collaborators developed pathway formalisms for computing donor-acceptor coupling through protein structures. DOI <Citation doi="10.1063/1.461142" label="10.1063/1.461142" /> and DOI <Citation doi="10.1021/ja00037a004" label="10.1021/ja00037a004" />.
+
+## Medical Relevance
+
+CoQ10 deficiencies disable Q-pool-mediated hops. Aging increases electron leak, creating premature O2 reduction to O2*- and feeding the radical-pair ROS pathways in oncology. Cardiac muscle is especially vulnerable because it is mitochondrion-dense; Friedreich ataxia cardiomyopathy disables FeS biogenesis and disrupts the normal electron-transfer order.
+
+## PCET
+
+ATP synthase and Complex I couple electron transfer, proton transfer, and conformational motion. In Complex I, four protons per NADH oxidation traverse water-wire and residue networks; multi-dimensional nuclear quantum effects can lower effective proton-transport barriers by roughly `20%` to `30%` in favorable hydrogen-bond geometries.

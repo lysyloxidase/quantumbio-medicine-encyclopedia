@@ -1,0 +1,19 @@
+## Established Methods
+
+<ClinicalRelevanceBox title="Rational drug design" indications={["lead optimization", "covalent inhibitor design", "photopharmacology", "binding kinetics"]}>
+  Quantum methods are already medicine-facing when they predict interaction energies, reaction barriers, protonation states, spectra, or nuclear quantum effects that change a lead series decision.
+</ClinicalRelevanceBox>
+
+1. DFT-based virtual screening: ligand-protein interaction energies, electrostatic potential maps, reaction barriers for covalent drugs such as Michael acceptors and acrylamides, and transition-state theory with QM/MM for covalent inhibitors.
+2. CASPT2 and CASSCF for excited-state drugs: photoaffinity probes, photodynamic therapy photosensitizers, and optogenetic or photoswitchable ligands.
+3. PIMD-based pharmacology: path-integral simulation of zero-point delocalization for pharmacophore protons, fluorine effects, and deuterium effects on bioavailability.
+4. Quantum ML potentials from 2023-2025: ANI-2x, MACE, Allegro, and AIMNet2 bring DFT-like surfaces closer to classical-MD cost for druglike systems, though careful validation is still mandatory. Allegro is the most directly cited recent scalable architecture here. DOI <Citation doi="10.1038/s41467-023-36329-y" label="10.1038/s41467-023-36329-y" />.
+5. Quantum molecular dynamics for binding free energies: replica-exchange path-integral methods and nuclear-quantum-effect-aware free-energy perturbation when H-bonding or proton motion controls potency.
+
+## Emerging Academic Methods
+
+Quantum-circuit chemistry on early NISQ hardware includes UCCSD-VQE calculations of small drug-fragment singlet-triplet gaps. It is not yet superior to classical CASPT2 or high-quality DFT workflows for production medicinal chemistry. Its near-term value is method development and small active-space benchmarking.
+
+## Practical Boundary
+
+For Phase 5 the approved workflow is classical hardware plus quantum chemistry. Quantum computing for drug design remains a future tool until it beats classical active-space methods on chemically relevant, error-corrected workloads.

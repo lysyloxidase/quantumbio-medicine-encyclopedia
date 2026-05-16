@@ -1,0 +1,26 @@
+## Mechanism
+
+<div className="article-meta">
+  <TierBadge tier={1} justification="Clinical PDT and singlet oxygen photochemistry are established." />
+  <TierBadge tier={2} justification="Rational quantum design of photosensitizers is promising but still model-to-clinic limited." />
+</div>
+
+Photosensitizer photophysics follows:
+
+```math
+S_0+h\nu\rightarrow S_1\rightarrow T_1,\qquad T_1+{}^3O_2\rightarrow S_0+{}^1O_2
+```
+
+Approved or clinically used photosensitizer pathways include porfimer sodium, temoporfin, 5-ALA to protoporphyrin IX, and talaporfin. Many useful singlet-oxygen quantum yields fall around `Phi_Delta = 0.4-0.8`, depending on solvent, aggregation, oxygen, and delivery. DOI <Citation doi="10.1039/B926014P" label="10.1039/B926014P" />.
+
+<ClinicalRelevanceBox title="Approved oncology PDT" indications={["actinic keratosis", "esophageal cancer", "lung cancer", "localized lesions"]}>
+  PDT is one of the clearest examples where spin-orbit coupling, triplet-state chemistry, oxygen transport, and clinical response are all part of the same therapeutic mechanism.
+</ClinicalRelevanceBox>
+
+## Quantum Design Parameters
+
+Heavy-atom-assisted spin-orbit coupling enhances intersystem crossing. The T1 state must sit above the O2 `1Delta_g` energy of about 0.98 eV, or 1270 nm. DOI <Citation doi="10.1039/B926014P" label="10.1039/B926014P" />. Conical intersections between S1 and S0 are non-radiative loss funnels, so rational design seeks to raise CI barriers above productive triplet pathways. CASSCF and CASPT2 calculations are useful for this optimization.
+
+## Antimicrobial PDT
+
+The same chemistry applies to MRSA, biofilm pathogens, and C. albicans. Cieplik and co-workers reviewed antimicrobial PDT fundamentals and clinical translation issues in dentistry and dermatology. DOI <Citation doi="10.1080/1040841X.2018.1467876" label="10.1080/1040841X.2018.1467876" />.

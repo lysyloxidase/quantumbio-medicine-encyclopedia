@@ -1,11 +1,13 @@
 import { PhenomenonArticle } from "@/components/content/PhenomenonArticle";
-import { WKBTunnelingViz } from "@/components/interactive/WKBTunnelingViz";
+import { DNAProtonTransferViz } from "@/components/interactive/DNAProtonTransferViz";
 import { getPhenomenon } from "@/lib/data";
+import DnaTunnelingContent from "@/content/applications/oncology/dna-tunneling.mdx";
 
 export default function DnaTunnelingPage() {
   return (
     <PhenomenonArticle phenomenon={getPhenomenon("dna-tunneling")}>
-      <WKBTunnelingViz />
+      <DnaTunnelingContent />
+      <DNAProtonTransferViz />
     </PhenomenonArticle>
   );
 }

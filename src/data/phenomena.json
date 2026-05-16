@@ -270,31 +270,52 @@
     "medical_specialty": "Oncology",
     "quantum_effect": "tunneling",
     "tier": 2,
-    "tier_justification": "Proton-transfer chemistry is plausible and model-supported, but direct links from tunneling events to cancer mutation spectra remain incomplete.",
+    "tier_justification": "Mechanism is robust for proton-transfer tautomer chemistry; the in-vivo fraction of cancer-relevant somatic mutations remains plausible but unresolved.",
     "headline_parameter": {
-      "name": "Tautomer lifetime",
-      "value": "ps to ns",
-      "uncertainty": "sequence and hydration dependent",
-      "source_doi": "10.1021/acs.jpcb.7b08785",
-      "source_year": 2017
+      "name": "Equilibrium tautomer fraction",
+      "value": "10^-4 to 10^-5",
+      "uncertainty": "geometry and polymerase-environment dependent",
+      "source_doi": "10.1038/s42005-022-00881-8",
+      "source_year": 2022
     },
     "key_equation": "P_{mut}\\sim P_{tunnel}P_{replication}",
     "decisive_studies": [
       {
-        "title": "Proton transfer in DNA base pairs by quantum dynamics",
-        "authors": "Slocombe et al.",
+        "title": "Tautomeric barriers in DNA base pairs",
+        "authors": "Slocombe, Al-Khalili, and Sacchi",
+        "year": 2021,
+        "doi": "10.1039/D0CP05781A",
+        "finding": "G-C tautomer barriers are about 0.5 to 0.6 eV, below strand-separation energy."
+      },
+      {
+        "title": "An open quantum systems approach to proton tunnelling in DNA",
+        "authors": "Slocombe, Sacchi, and Al-Khalili",
         "year": 2022,
         "doi": "10.1038/s42005-022-00881-8",
-        "finding": "Open-system modeling links proton transfer, environment, and base-pair misrecognition."
+        "finding": "Tunneling contribution exceeds classical barrier hopping by several orders of magnitude."
+      },
+      {
+        "title": "Quantum tunnelling effects in guanine-thymine wobble misincorporation",
+        "authors": "Slocombe, Winokan, Al-Khalili, and Sacchi",
+        "year": 2023,
+        "doi": "10.1021/acs.jpclett.2c03171",
+        "finding": "QM/MM predicts a polymerase tunneling-ready configuration that increases proton-transfer rates by about 100-fold."
       }
     ],
     "contradicting_evidence": [
       {
-        "title": "DNA polymerase fidelity and induced fit",
-        "authors": "Johnson",
-        "year": 2010,
-        "doi": "10.1016/j.bbapap.2010.05.007",
-        "finding": "Polymerase proofreading and conformational selection explain much of observed fidelity without invoking tunneling as the dominant cause."
+        "title": "Solvent and stacking effects on DNA tautomer wells",
+        "authors": "Soler-Polo et al.",
+        "year": 2019,
+        "doi": "10.1021/acs.jctc.9b00757",
+        "finding": "Stacking and solvent in B-DNA can flatten tautomeric wells and weaken simple double-proton-transfer claims."
+      },
+      {
+        "title": "Zero-point suppression of double-proton tunneling",
+        "authors": "J Org Chem study",
+        "year": 2025,
+        "doi": "10.1021/acs.joc.5c00827",
+        "finding": "Zero-point energy can suppress double-proton tunneling in selected base-pair geometries."
       }
     ],
     "clinical_translation": {
@@ -314,20 +335,34 @@
     "tier": 2,
     "tier_justification": "Spin-dependent radical chemistry is robust, but clinically selective ROS control in tumors remains preclinical.",
     "headline_parameter": {
-      "name": "Singlet-triplet mixing rate",
-      "value": "0.1 to 10 MHz",
-      "uncertainty": "hyperfine-map dependent",
-      "source_doi": "10.1038/nature06834",
-      "source_year": 2008
+      "name": "Zeeman-matched RF resonance",
+      "value": "1.4 MHz at 50 microtesla",
+      "uncertainty": "hyperfine and exchange dependent",
+      "source_doi": "10.1038/srep38543",
+      "source_year": 2016
     },
     "key_equation": "\\Phi_S=k_S\\int_0^\\infty \\mathrm{Tr}[Q_S\\rho(t)]dt",
     "decisive_studies": [
       {
-        "title": "Chemical compass model of avian magnetoreception",
-        "authors": "Maeda et al.",
-        "year": 2008,
-        "doi": "10.1038/nature06834",
-        "finding": "Provides an experimental radical-pair yield framework for weak magnetic-field effects."
+        "title": "Spin biochemistry modulates ROS production by radio frequency magnetic fields",
+        "authors": "Usselman, Hill, Singel, and Martino",
+        "year": 2014,
+        "doi": "10.1371/journal.pone.0093065",
+        "finding": "RF magnetic fields altered ROS levels in a spin-biochemical framework."
+      },
+      {
+        "title": "The quantum biology of reactive oxygen species partitioning impacts cellular bioenergetics",
+        "authors": "Usselman et al.",
+        "year": 2016,
+        "doi": "10.1038/srep38543",
+        "finding": "1.4 MHz fields at about 50 microtesla shifted cellular O2*- and H2O2 partitioning."
+      },
+      {
+        "title": "Radical-pair ROS partitioning in electron-transferring flavoprotein",
+        "authors": "Usselman et al.",
+        "year": 2024,
+        "doi": "10.3389/fphys.2024.1348395",
+        "finding": "Triplet-born RPM predicted about 3x O2*- over H2O2; purified-protein experiments found about 4x."
       }
     ],
     "clinical_translation": {
@@ -348,7 +383,7 @@
     "tier_justification": "PDT is clinically approved and its intersystem crossing and triplet energy transfer chemistry are directly measured.",
     "headline_parameter": {
       "name": "Singlet oxygen quantum yield",
-      "value": "0.1 to 0.8",
+      "value": "0.4 to 0.8",
       "uncertainty": "photosensitizer and oxygen dependent",
       "source_doi": "10.1039/B606111C",
       "source_year": 2006
@@ -397,7 +432,7 @@
       }
     ],
     "clinical_translation": {
-      "status": "trial",
+      "status": "approved",
       "indications": ["recurrent head and neck cancer", "glioblastoma"],
       "timeline": "mid-term"
     },

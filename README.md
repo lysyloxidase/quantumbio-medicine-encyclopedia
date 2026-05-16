@@ -1,31 +1,66 @@
 # QuantumBio in Medicine Encyclopedia
 
-Version 1.0 encyclopedia covering quantum effects in medicine, with typed phenomenon data, MDX content, a three-tier evidence system, reusable medical components, interactive calculators, and final reference appendices.
+QuantumBio in Medicine Encyclopedia is a Next.js knowledge base for medicine-facing quantum biology. It separates established clinical quantum technologies from plausible biological mechanisms and speculative frontier claims using an explicit three-tier evidence system.
 
-Included reference surfaces:
+## What Is Inside
 
-- Part III computational toolbox table
-- Part IV 26-entry decisive studies table with sorting and filters
-- Part V six controversies with citations on both sides
-- Part VI nine-equation KaTeX appendix
-- 1953 to 2026 timeline with 30+ events
-- 200+ term glossary with cross-links
-- Adaptive quizzes for every generated quiz route
+- Foundations for tunneling, coherence, entanglement, spin, open systems, ENAQT, macromolecule models, and decoherence.
+- Twenty-four medical application modules across oncology, neurology, ophthalmology, pharmacology, mitochondrial medicine, diagnostics, immunology, aging, and infectious disease.
+- Interactive visual tools for WKB tunneling, kinetic isotope effects, radical-pair ROS, Marcus electron transfer, singlet oxygen yield, BNCT, conical intersections, hyperfine compass physics, Posner dynamics, and more.
+- Part III computational toolbox table for QuTiP, Spinach, MolSpin, OpenMolcas, ORCA, PySCF, ADF, DALTON, QM/MM, and path-integral workflows.
+- Part IV 26-entry decisive studies table with sorting and filters by phenomenon, tier, year, and medical specialty.
+- Part V six controversy panels with citations on both sides of each debate.
+- Part VI nine-equation KaTeX appendix with physical interpretation and medical relevance.
+- 1953 to 2026 timeline, 200+ term glossary with cross-links, and adaptive quiz routes.
 
-## Commands
+## Evidence Tiers
+
+| Tier | Meaning | Examples |
+|---|---|---|
+| Tier 1 | Robust clinical, industrialized, or directly measured mechanisms | MRI, PDT, BNCT, rhodopsin photochemistry, CYP450 KIEs, OPM/NV sensing |
+| Tier 2 | Plausible mechanisms with partial biological support | DNA proton tunneling in vivo, radical-pair ROS therapy windows, photobiomodulation mechanisms |
+| Tier 3 | Speculative claims awaiting decisive tests | non-trivial receptor coherence, quantum telomere claims, broad consciousness claims |
+
+## Local Development
+
+Install dependencies and start the dev server:
 
 ```bash
 npm install
 npm run dev
+```
+
+Then open:
+
+```text
+http://127.0.0.1:3000
+```
+
+If port 3000 is busy:
+
+```bash
+npm run dev -- --hostname 127.0.0.1 --port 3001
+```
+
+## Quality Commands
+
+```bash
+npm run typecheck
+npm run lint
+npm test
+npm run build
 npm run quality
 ```
 
-The local shell used to create this scaffold did not have Node.js or npm available, so the commands above are the intended verification path once a JavaScript runtime is installed.
+## Repository Notes
 
-## Evidence Tiers
+- Version: `1.0.0`
+- Default branch: `main`
+- Release tag: `v1.0.0`
+- Owner: `lysyloxidase`
 
-- Tier 1: robust experimental and clinical anchor
-- Tier 2: plausible mechanism with partial biological support
-- Tier 3: speculative or theory-heavy claim requiring decisive tests
+## Caveats
 
 Every page includes the required educational and clinical caveats: "Educational resource. NOT medical advice or investment guidance." This is also not treatment guidance or product endorsement.
+
+Quantum biology in medicine is a real but uneven field. The strongest claims are where quantum physics is already clinical or directly measured; the weakest claims are where mechanisms await decisive clinical tests.

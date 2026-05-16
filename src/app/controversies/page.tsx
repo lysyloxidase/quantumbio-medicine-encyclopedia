@@ -1,5 +1,11 @@
+import type { Metadata } from "next";
 import { ControversyPanel } from "@/components/content/ControversyPanel";
 import { controversies } from "@/lib/data";
+
+export const metadata: Metadata = {
+  title: "Controversies | QuantumBio Medicine",
+  description: "Six evidence-balanced controversies in medical quantum biology with primary citations on both sides."
+};
 
 export default function ControversiesPage() {
   return (

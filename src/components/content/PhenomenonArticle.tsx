@@ -14,8 +14,21 @@ interface PhenomenonArticleProps {
 }
 
 export function PhenomenonArticle({ phenomenon, children }: PhenomenonArticleProps) {
+  const structuredData = {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    headline: phenomenon.name,
+    description: phenomenon.tier_justification,
+    articleSection: phenomenon.section,
+    about: [phenomenon.medical_specialty, phenomenon.quantum_effect],
+    citation: phenomenon.decisive_studies.map((study) => `https://doi.org/${study.doi}`),
+    isAccessibleForFree: true,
+    learningResourceType: "Educational resource"
+  };
+
   return (
     <main className="page-shell">
+      <script dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }} type="application/ld+json" />
       <header className="article-header">
         <div className="article-meta">
           <TierBadge tier={phenomenon.tier} justification={phenomenon.tier_justification} />

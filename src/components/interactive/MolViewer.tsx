@@ -55,7 +55,13 @@ export function MolViewer({ pdbPath = "/structures/6PU0.pdb" }: MolViewerProps) 
   return (
     <section className="viz-panel">
       <p className="eyebrow">Molecular viewer</p>
-      <div className="mol-viewer" ref={hostRef} />
+      <div
+        aria-label="Interactive molecular viewer for cryptochrome 4 PDB 6PU0"
+        className="mol-viewer"
+        ref={hostRef}
+        role="application"
+        tabIndex={0}
+      />
       <p className="mol-status">{status}</p>
     </section>
   );

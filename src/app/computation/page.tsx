@@ -1,14 +1,10 @@
-import { DOSensitivity } from "@/components/charts/DOSensitivity";
-import { MolViewer } from "@/components/interactive/MolViewer";
+import type { Metadata } from "next";
+import { ComputationalToolboxTable } from "@/components/content/ComputationalToolboxTable";
 
-const tools = [
-  "QM/MM active-site modeling",
-  "Path-integral molecular dynamics",
-  "Lindblad and Redfield open-system dynamics",
-  "Spin Hamiltonian propagation",
-  "Marcus electron-transfer scans",
-  "Monte Carlo radiation transport"
-];
+export const metadata: Metadata = {
+  title: "Computational Toolbox | QuantumBio Medicine",
+  description: "Quantum chemistry, spin dynamics, QM/MM, and path-integral tools used in medical quantum biology."
+};
 
 export default function ComputationPage() {
   return (
@@ -20,17 +16,18 @@ export default function ComputationPage() {
       </header>
       <div className="article-panel">
         <section className="grid">
-          <div className="grid two">
-            {tools.map((tool) => (
-              <article className="medical-card" key={tool}>
-                <h3>{tool}</h3>
-                <p>Use when the measured endpoint and the model scale match the biological question.</p>
-              </article>
-            ))}
-          </div>
-          <MolViewer />
+          <ComputationalToolboxTable />
+          <article className="medical-card">
+            <p className="eyebrow">Model-selection rule</p>
+            <p>Use the smallest model that still contains the relevant degree of freedom: electronic structure for bond breaking, spin dynamics for radical pairs, QM/MM for active sites, path integrals for nuclear quantum effects, and open-system methods when the environment is part of the mechanism.</p>
+          </article>
         </section>
-        <DOSensitivity />
+        <aside className="grid">
+          <article className="medical-card">
+            <p className="eyebrow">Performance boundary</p>
+            <p>Heavy browser tools are intentionally absent here. Molecular viewers stay on structure pages, and Pyodide-style simulations stay on playground pages so the toolbox reference remains light.</p>
+          </article>
+        </aside>
       </div>
     </main>
   );

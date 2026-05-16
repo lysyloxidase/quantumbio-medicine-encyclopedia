@@ -1,5 +1,11 @@
+import type { Metadata } from "next";
 import { EquationCard } from "@/components/content/EquationCard";
 import { equations } from "@/lib/equations";
+
+export const metadata: Metadata = {
+  title: "Equation Appendix | QuantumBio Medicine",
+  description: "KaTeX-rendered equations for tunneling, open systems, radical pairs, Marcus theory, superradiance, KIE, and ENAQT."
+};
 
 export default function EquationsPage() {
   return (
@@ -15,7 +21,7 @@ export default function EquationsPage() {
             equation={equation.latex}
             interpretation={equation.interpretation}
             key={equation.name}
-            medicalLink="Use only when the variables can be measured or bounded in the biological system."
+            medicalLink={equation.medicalLink}
             title={equation.name}
           />
         ))}

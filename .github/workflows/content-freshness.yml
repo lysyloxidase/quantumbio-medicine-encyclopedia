@@ -1,0 +1,18 @@
+name: content-freshness
+
+on:
+  schedule:
+    - cron: "0 9 * * 1"
+  workflow_dispatch:
+
+jobs:
+  literature-watch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check preprint feeds
+        run: |
+          set -euo pipefail
+          echo "Recent medRxiv/bioRxiv quantum biology medicine candidates" >> "$GITHUB_STEP_SUMMARY"
+          curl -fsSL "https://api.biorxiv.org/details/biorxiv/2025-01-01/$(date +%Y-%m-%d)/0" \
+            | grep -Eio "quantum|radical pair|cryptochrome|tunneling|photobiomodulation|magnetoreception" \
+            | sort | uniq -c >> "$GITHUB_STEP_SUMMARY" || true

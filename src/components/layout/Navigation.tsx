@@ -1,6 +1,6 @@
 "use client";
 
-import { Activity, Atom, BookOpen, Clock, FlaskConical, Home, Library, Table2 } from "lucide-react";
+import { Activity, Atom, BookOpen, Clock, FlaskConical, Home, Info, Library, Table2 } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { TierFilter } from "@/components/layout/TierFilter";
@@ -13,7 +13,8 @@ const navItems = [
   { href: "/decisive-studies", label: "Studies", icon: Table2 },
   { href: "/controversies", label: "Debates", icon: FlaskConical },
   { href: "/glossary", label: "Glossary", icon: Library },
-  { href: "/timeline", label: "Timeline", icon: Clock }
+  { href: "/timeline", label: "Timeline", icon: Clock },
+  { href: "/about", label: "About", icon: Info }
 ];
 
 export function Navigation() {

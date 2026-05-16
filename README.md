@@ -1,6 +1,16 @@
 # QuantumBio in Medicine Encyclopedia
 
-Phase 1 scaffold for a Next.js encyclopedia covering quantum effects in medicine, with typed phenomenon data, MDX content, a three-tier evidence system, reusable medical components, interactive calculators, and test scaffolding.
+Version 1.0 encyclopedia covering quantum effects in medicine, with typed phenomenon data, MDX content, a three-tier evidence system, reusable medical components, interactive calculators, and final reference appendices.
+
+Included reference surfaces:
+
+- Part III computational toolbox table
+- Part IV 26-entry decisive studies table with sorting and filters
+- Part V six controversies with citations on both sides
+- Part VI nine-equation KaTeX appendix
+- 1953 to 2026 timeline with 30+ events
+- 200+ term glossary with cross-links
+- Adaptive quizzes for every generated quiz route
 
 ## Commands
 
@@ -18,4 +28,4 @@ The local shell used to create this scaffold did not have Node.js or npm availab
 - Tier 2: plausible mechanism with partial biological support
 - Tier 3: speculative or theory-heavy claim requiring decisive tests
 
-Every page includes the required footer disclaimer: "Educational resource. NOT medical advice or investment guidance."
+Every page includes the required educational and clinical caveats: "Educational resource. NOT medical advice or investment guidance." This is also not treatment guidance or product endorsement.

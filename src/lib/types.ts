@@ -62,6 +62,7 @@ export interface MedicalPhenomenon {
 
 export interface DecisiveStudyRecord extends DecisiveStudy {
   section: string;
+  phenomenon: string;
   domain: MedicalSpecialty;
   tier: EvidenceTier;
   why_decisive: string;
@@ -73,6 +74,8 @@ export interface Controversy {
   tier: EvidenceTier;
   pro: string[];
   contra: string[];
+  pro_citations?: DecisiveStudy[];
+  contra_citations?: DecisiveStudy[];
   citations: DecisiveStudy[];
 }
 

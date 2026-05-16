@@ -17,7 +17,7 @@ export function EquationCard({ equation, title = "Key equation", interpretation,
   return (
     <section className="equation-card">
       <p className="eyebrow">{title}</p>
-      <div className="equation-render" dangerouslySetInnerHTML={{ __html: rendered }} />
+      <div aria-label={`${title} rendered equation`} className="equation-render" dangerouslySetInnerHTML={{ __html: rendered }} />
       <p>{interpretation}</p>
       <p>
         <strong>Medical link:</strong> {medicalLink}

@@ -31,7 +31,7 @@ describe("phase 5 application content", () => {
       expect(content).toContain(doi);
     }
 
-    expect(content).toContain("AXS-05/Auvelity");
+    expect(content).toContain("Dextromethorphan plus bupropion");
     expect(content).toContain("not a deuterated drug");
   });
 

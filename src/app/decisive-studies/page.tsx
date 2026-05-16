@@ -1,6 +1,11 @@
-import { Citation } from "@/components/content/Citation";
-import { TierBadge } from "@/components/content/TierBadge";
+import type { Metadata } from "next";
+import { DecisiveStudiesTable } from "@/components/content/DecisiveStudiesTable";
 import { decisiveStudies } from "@/lib/data";
+
+export const metadata: Metadata = {
+  title: "Decisive Studies | QuantumBio Medicine",
+  description: "Sortable and filterable 26-entry evidence table for medical quantum biology."
+};
 
 export default function DecisiveStudiesPage() {
   return (
@@ -10,37 +15,7 @@ export default function DecisiveStudiesPage() {
         <h1>Decisive studies</h1>
         <p className="lede">Twenty-six papers and experiments that define what each claim must explain.</p>
       </header>
-      <div style={{ overflowX: "auto" }}>
-        <table className="parameter-table">
-          <thead>
-            <tr>
-              <th>Entry</th>
-              <th>Study</th>
-              <th>Domain</th>
-              <th>Tier</th>
-              <th>DOI</th>
-            </tr>
-          </thead>
-          <tbody>
-            {decisiveStudies.map((study) => (
-              <tr className="tier-content" data-tier={study.tier} key={study.section}>
-                <td className="mono">{study.section}</td>
-                <td>
-                  <strong>{study.title}</strong>
-                  <p>{study.why_decisive}</p>
-                </td>
-                <td>{study.domain}</td>
-                <td>
-                  <TierBadge tier={study.tier} justification={study.finding} />
-                </td>
-                <td>
-                  <Citation doi={study.doi} label="CrossRef" />
-                </td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
+      <DecisiveStudiesTable studies={decisiveStudies} />
     </main>
   );
 }

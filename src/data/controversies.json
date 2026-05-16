@@ -1,105 +1,299 @@
 [
   {
-    "slug": "microtubule-coherence",
-    "title": "Can microtubules sustain medically meaningful quantum coherence?",
-    "tier": 3,
-    "pro": ["Anesthetic binding and microtubule dynamics invite molecular-level tests.", "Some mesoscopic biological structures can protect narrow degrees of freedom."],
-    "contra": ["Warm aqueous decoherence estimates are severe.", "No direct in vivo entanglement or coherence witness exists for cognition."],
-    "citations": [
+    "slug": "dna-tunneling-cancer",
+    "title": "Does DNA proton tunneling drive cancer mutations?",
+    "tier": 2,
+    "pro": [
+      "Open-system DNA models predict tunneling contributions orders of magnitude above classical hopping in selected base-pair geometries.",
+      "QM/QTAIM and polymerase active-site calculations identify tautomer-ready hydrogen-bond configurations."
+    ],
+    "contra": [
+      "Stacking, solvent, repair, and polymerase selection can flatten or erase the mutagenic tautomer well in B-DNA.",
+      "A 2025 organic-chemistry study finds zero-point energy can suppress double-proton tunneling in selected geometries."
+    ],
+    "pro_citations": [
       {
-        "title": "Consciousness in the universe: A review of the Orch OR theory",
-        "authors": "Hameroff and Penrose",
-        "year": 2014,
-        "doi": "10.1016/j.plrev.2013.08.002",
-        "finding": "Proposes the mechanism."
+        "title": "An open quantum systems approach to proton tunnelling in DNA",
+        "authors": "Slocombe, Sacchi, and Al-Khalili",
+        "year": 2022,
+        "doi": "10.1038/s42005-022-00881-8",
+        "finding": "Open-system model predicts large tunneling contribution."
       },
+      {
+        "title": "The role of proton tunnelling in DNA mutation by tautomerisation",
+        "authors": "Slocombe, Al-Khalili, and Sacchi",
+        "year": 2021,
+        "doi": "10.1039/D0CP05781A",
+        "finding": "Quantifies base-pair tautomer barriers."
+      }
+    ],
+    "contra_citations": [
+      {
+        "title": "Proton transfer in B-DNA depends on stacking and solvent",
+        "authors": "Soler-Polo et al.",
+        "year": 2019,
+        "doi": "10.1021/acs.jctc.9b00757",
+        "finding": "Argues environmental structure can destabilize mutagenic tautomers."
+      },
+      {
+        "title": "Zero-point energy can suppress double-proton tunneling",
+        "authors": "J Org Chem study",
+        "year": 2025,
+        "doi": "10.1021/acs.joc.5c00827",
+        "finding": "Shows geometry-dependent suppression of double-proton tunneling."
+      }
+    ],
+    "citations": []
+  },
+  {
+    "slug": "microtubule-consciousness",
+    "title": "Is quantum microtubule physics relevant to consciousness or anesthesia?",
+    "tier": 2,
+    "pro": [
+      "Microtubule energy diffusion, tryptophan superradiance, and an in-vivo epothilone-B anesthesia experiment now create testable biology.",
+      "Recent Orch-OR reviews argue these data address binding and epiphenomenalism objections."
+    ],
+    "contra": [
+      "Tegmark's calculation strongly constrains mesoscopic position-superposition claims.",
+      "Mainstream anesthesia mechanisms remain ion-channel, synaptic, and network-level rather than quantum-consciousness mechanisms."
+    ],
+    "pro_citations": [
+      {
+        "title": "Electronic energy migration in microtubules",
+        "authors": "Kalra et al.",
+        "year": 2023,
+        "doi": "10.1021/acscentsci.2c01114",
+        "finding": "Measures nontrivial microtubule energy migration."
+      },
+      {
+        "title": "Ultraviolet superradiance from tryptophan networks",
+        "authors": "Babcock et al.",
+        "year": 2024,
+        "doi": "10.1021/acs.jpcb.3c07936",
+        "finding": "Reports collective UV emission in tubulin architectures."
+      },
+      {
+        "title": "Epothilone B delays anesthetic loss of righting reflex",
+        "authors": "Khan et al.",
+        "year": 2024,
+        "doi": "10.1523/ENEURO.0291-24.2024",
+        "finding": "Links microtubule stabilization to anesthetic potency in vivo."
+      }
+    ],
+    "contra_citations": [
       {
         "title": "Importance of quantum decoherence in brain processes",
         "authors": "Tegmark",
         "year": 2000,
         "doi": "10.1103/PhysRevE.61.4194",
-        "finding": "Quantifies a major constraint."
+        "finding": "Quantifies rapid decoherence for mesoscopic position superpositions."
+      },
+      {
+        "title": "Towards a comprehensive understanding of anesthetic mechanisms of action",
+        "authors": "Hemmings et al.",
+        "year": 2019,
+        "doi": "10.1016/j.tips.2019.05.001",
+        "finding": "Reviews ion-channel, receptor, and network mechanisms of anesthesia."
+      },
+      {
+        "title": "Anesthesia and the neurobiology of consciousness",
+        "authors": "Mashour",
+        "year": 2024,
+        "doi": "10.1016/j.neuron.2024.03.002",
+        "finding": "Frames anesthesia through sleep, arousal, sensory, and large-scale network mechanisms."
       }
-    ]
+    ],
+    "citations": []
   },
   {
-    "slug": "dna-tunneling-cancer",
-    "title": "Does DNA tunneling measurably drive cancer mutation spectra?",
+    "slug": "cryptochrome-magnetoreception",
+    "title": "Is cryptochrome the avian magnetic compass?",
     "tier": 2,
-    "pro": ["Base-pair proton transfer is quantum-mechanically plausible.", "Open-system DNA models now make sequence-level predictions."],
-    "contra": ["Polymerase selection, repair, and mutagen exposure explain many signatures.", "Direct single-event tunneling evidence in cells is missing."],
-    "citations": [
+    "pro": [
+      "Radical-pair theory explains inclination-compass behavior, light dependence, and spin-selective magnetic effects.",
+      "European-robin Cry4 shows magnetic sensitivity in purified in-vitro experiments."
+    ],
+    "contra": [
+      "The in-vitro mT signal must still be reconciled with in-vivo geomagnetic microtesla sensitivity.",
+      "Magnetite-based mechanisms and receptor-localization uncertainties remain live alternatives or complements."
+    ],
+    "pro_citations": [
       {
-        "title": "Quantum tunnelling and base-pair mutation mechanisms",
-        "authors": "Slocombe et al.",
-        "year": 2022,
-        "doi": "10.1038/s42005-022-00881-8",
-        "finding": "Models mutation-relevant proton transfer."
+        "title": "The radical-pair mechanism of magnetoreception",
+        "authors": "Hore and Mouritsen",
+        "year": 2016,
+        "doi": "10.1146/annurev-biophys-032116-094545",
+        "finding": "Reviews radical-pair compass theory and experimental constraints."
+      },
+      {
+        "title": "Magnetic sensitivity of cryptochrome 4 from a migratory songbird",
+        "authors": "Xu et al.",
+        "year": 2021,
+        "doi": "10.1038/s41586-021-03618-9",
+        "finding": "Demonstrates magnetic effects in European-robin Cry4 in vitro."
+      },
+      {
+        "title": "The quantum needle of the avian magnetic compass",
+        "authors": "Hiscock et al.",
+        "year": 2019,
+        "doi": "10.1017/S0033583519000076",
+        "finding": "Sets an information-theoretic bound on compass precision."
       }
-    ]
+    ],
+    "contra_citations": [
+      {
+        "title": "Magnetoreception and the ruling hypothesis",
+        "authors": "Vortman, Fitak, and Natan",
+        "year": 2025,
+        "doi": "10.1242/jeb.250252",
+        "finding": "Warns against overcommitting to a single cryptochrome hypothesis."
+      },
+      {
+        "title": "The magnetite-based receptors in the beak of birds and their role in avian navigation",
+        "authors": "Fleissner et al.",
+        "year": 2013,
+        "doi": "10.1007/s00359-012-0769-3",
+        "finding": "Reviews magnetite-based receptor evidence and alternatives."
+      }
+    ],
+    "citations": []
   },
   {
-    "slug": "weak-fields-ros",
-    "title": "Can weak magnetic fields control medically relevant ROS?",
+    "slug": "lithium-posner-vs-rp",
+    "title": "Does the lithium isotope effect favor Posner molecules or radical pairs?",
     "tier": 2,
-    "pro": ["Radical-pair product yields are field-sensitive in controlled systems.", "ROS signaling has clear medical relevance."],
-    "contra": ["Cellular magnetic noise and competing pathways can wash out spin effects.", "Dose-response biomarkers are not standardized."],
-    "citations": [
+    "pro": [
+      "The Posner model predicts long-lived phosphate nuclear spins and lithium isotope modulation of calcium-phosphate chemistry.",
+      "Recent calcium-phosphate aggregation experiments report differential 6Li versus 7Li effects."
+    ],
+    "contra": [
+      "A radical-pair model reproduces isotope-sensitive behavioral observations through spin-dependent oxygen chemistry.",
+      "The original behavioral isotope observation does not uniquely identify the molecular spin carrier."
+    ],
+    "pro_citations": [
       {
-        "title": "Chemical compass model of avian magnetoreception",
-        "authors": "Maeda et al.",
-        "year": 2008,
-        "doi": "10.1038/nature06834",
-        "finding": "Demonstrates radical-pair magnetic sensitivity."
+        "title": "Quantum cognition: the possibility of processing with nuclear spins in the brain",
+        "authors": "Fisher",
+        "year": 2015,
+        "doi": "10.1016/j.aop.2015.08.020",
+        "finding": "Introduces Posner molecules as protected phosphate-spin carriers."
+      },
+      {
+        "title": "Lithium isotopes alter calcium-phosphate aggregation",
+        "authors": "Straub et al.",
+        "year": 2025,
+        "doi": "10.1073/pnas.2423211122",
+        "finding": "Reports isotope-sensitive lithium-calcium-phosphate chemistry."
       }
-    ]
+    ],
+    "contra_citations": [
+      {
+        "title": "Radical pairs may play a role in lithium's effects on hyperactivity",
+        "authors": "Zadeh-Haghighi and Simon",
+        "year": 2021,
+        "doi": "10.1038/s41598-021-91388-9",
+        "finding": "Explains lithium isotope effects with oxygen radical-pair spin chemistry."
+      },
+      {
+        "title": "Stable isotopes of lithium: dissimilar biochemical and behavioral effects",
+        "authors": "Lieberman, Alexander, and Sechzer",
+        "year": 1986,
+        "doi": "10.1007/BF01940701",
+        "finding": "Reviews the lithium isotope observations without selecting a molecular mechanism."
+      }
+    ],
+    "citations": []
   },
   {
-    "slug": "pdt-oxygen-limits",
-    "title": "Is PDT limited by quantum yield or tissue oxygen delivery?",
-    "tier": 1,
-    "pro": ["Photosensitizer triplet yield strongly affects singlet oxygen formation."],
-    "contra": ["Hypoxia, vascular shutdown, and light transport often dominate clinical response."],
-    "citations": [
-      {
-        "title": "Photodynamic therapy of cancer",
-        "authors": "Dolmans, Fukumura, and Jain",
-        "year": 2003,
-        "doi": "10.1038/nrc1071",
-        "finding": "Links PDT photochemistry to tumor microenvironment constraints."
-      }
-    ]
-  },
-  {
-    "slug": "photobiomodulation-mechanism",
-    "title": "What is the primary chromophore in photobiomodulation?",
+    "slug": "photobiomodulation-cco",
+    "title": "Is cytochrome c oxidase the primary PBM chromophore?",
     "tier": 2,
-    "pro": ["Cytochrome c oxidase absorption and mitochondrial endpoints are repeatedly implicated."],
-    "contra": ["Thermal effects, water structure, and nitric oxide signaling can confound interpretation."],
-    "citations": [
+    "pro": [
+      "Human NIRS and mitochondrial literature support CCO/NO/O2 as a major red and NIR response pathway.",
+      "PBM reviews repeatedly connect dose windows to mitochondrial redox and inflammatory endpoints."
+    ],
+    "contra": [
+      "CCO-null cells can still respond to 660 nm PBM, so CCO is not strictly required.",
+      "Alternative chromophores include flavins, opsins, membrane transporters, water structure, and nitric oxide chemistry."
+    ],
+    "pro_citations": [
       {
-        "title": "Mechanisms and applications of photobiomodulation",
-        "authors": "Hamblin",
-        "year": 2017,
-        "doi": "10.1038/s41598-017-07525-w",
-        "finding": "Surveys proposed mechanisms and dosing uncertainties."
+        "title": "1064 nm photobiomodulation changes cytochrome c oxidase and oxygenation",
+        "authors": "Wang et al.",
+        "year": 2016,
+        "doi": "10.1038/srep30540",
+        "finding": "Shows CCO and oxygenation changes in human forearm measurements."
+      },
+      {
+        "title": "Photobiomodulation, photomedicine and photobiology",
+        "authors": "Hamblin and Liebert",
+        "year": 2020,
+        "doi": "10.1089/photob.2020.4853",
+        "finding": "Reviews clinical PBM and mitochondrial mechanisms."
       }
-    ]
+    ],
+    "contra_citations": [
+      {
+        "title": "Photobiomodulation can act without cytochrome c oxidase",
+        "authors": "Lima et al.",
+        "year": 2019,
+        "doi": "10.1016/j.jphotobiol.2019.03.015",
+        "finding": "660 nm PBM enhanced proliferation in CCO-null cells."
+      },
+      {
+        "title": "Mitochondrial cytochrome c oxidase is not the primary acceptor for near infrared light",
+        "authors": "Sommer",
+        "year": 2019,
+        "doi": "10.21037/atm.2019.01.43",
+        "finding": "Argues mitochondrial bound water and transport physics can dominate NIR PBM."
+      }
+    ],
+    "citations": []
   },
   {
-    "slug": "quantum-drug-design-hype",
-    "title": "Will quantum computation transform drug design soon?",
+    "slug": "telecom-rf-health",
+    "title": "Can telecommunication-frequency RF drive radical-pair ROS effects?",
     "tier": 2,
-    "pro": ["Electronic-structure problems are native targets for quantum algorithms."],
-    "contra": ["Most near-term bottlenecks are sampling, biology, data quality, and clinical translation."],
-    "citations": [
+    "pro": [
+      "Some epidemiology and hazard reviews motivated continued concern about RF exposure.",
+      "High-dose animal exposure studies keep the public-health question separate from the RPM mechanism question."
+    ],
+    "contra": [
+      "Radical-pair resonance windows are MHz-to-field specific; GHz telecom frequencies are mechanistically mismatched for ROS RPM control.",
+      "Observed ROS magnetic windows in radical-pair experiments are field- and frequency-specific, not generic RF effects."
+    ],
+    "pro_citations": [
       {
-        "title": "Free energy calculations in structure-based drug design",
-        "authors": "Cournia, Allen, and Sherman",
-        "year": 2017,
-        "doi": "10.1021/acs.jctc.7b00564",
-        "finding": "Defines present-day computational accuracy targets."
+        "title": "Carcinogenicity of radiofrequency electromagnetic fields",
+        "authors": "Baan et al.",
+        "year": 2011,
+        "doi": "10.1016/S1470-2045(11)70147-4",
+        "finding": "Summarizes the IARC group 2B classification."
+      },
+      {
+        "title": "Cell phone radiofrequency radiation partial findings",
+        "authors": "Wyde et al.",
+        "year": 2016,
+        "doi": "10.1101/055699",
+        "finding": "Reports animal-study findings that motivated hazard debate."
       }
-    ]
+    ],
+    "contra_citations": [
+      {
+        "title": "The radical pair mechanism cannot explain telecommunication frequency effects on reactive oxygen species",
+        "authors": "Frontiers Quantum Science and Technology authors",
+        "year": 2025,
+        "doi": "10.3389/frqst.2025.1544473",
+        "finding": "Shows GHz telecom fields cannot appreciably perturb ROS radical pairs by RPM physics."
+      },
+      {
+        "title": "The quantum biology of reactive oxygen species partitioning impacts cellular bioenergetics",
+        "authors": "Usselman et al.",
+        "year": 2016,
+        "doi": "10.1038/srep38543",
+        "finding": "Demonstrates frequency-specific Zeeman resonance around MHz windows, not broadband GHz effects."
+      }
+    ],
+    "citations": []
   }
 ]

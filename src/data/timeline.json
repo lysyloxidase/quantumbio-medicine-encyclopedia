@@ -1,68 +1,224 @@
 [
   {
     "year": 1953,
-    "title": "DNA structure anchors molecular genetics",
-    "description": "Base pairing turns proton position and tautomer chemistry into medically relevant molecular questions.",
+    "title": "Watson-Crick DNA structure and rare-tautomer hypothesis",
+    "description": "Base pairing turns proton position into a mutation mechanism relevant to oncology.",
     "tier": 1
   },
   {
-    "year": 1960,
-    "title": "Marcus electron-transfer theory matures",
-    "description": "Rates become computable from driving force, distance, and reorganization energy.",
+    "year": 1956,
+    "title": "Marcus theory of electron transfer",
+    "description": "Electron-transfer rates become computable from reorganization energy and driving force.",
     "tier": 1
   },
   {
-    "year": 1977,
-    "title": "MRI gradient encoding",
-    "description": "Nuclear spin physics enters clinical imaging.",
-    "tier": 1
+    "year": 1963,
+    "title": "Lowdin proposes DNA proton tunneling",
+    "description": "Quantum proton transfer enters the mutation literature.",
+    "tier": 2
   },
   {
-    "year": 1994,
-    "title": "Rhodopsin ultrafast isomerization measured",
-    "description": "Vision becomes a flagship medical example of nonadiabatic photochemistry.",
+    "year": 1978,
+    "title": "Schulten radical-pair compass hypothesis",
+    "description": "Spin chemistry becomes a candidate biological magnetoreceptor mechanism.",
+    "tier": 2
+  },
+  {
+    "year": 1986,
+    "title": "Li-6 and Li-7 behavioral isotope differences",
+    "description": "Lithium isotope effects create a psychiatric pharmacology puzzle.",
+    "tier": 2
+  },
+  {
+    "year": 1989,
+    "title": "Penrose raises quantum-consciousness questions",
+    "description": "The modern quantum-consciousness debate enters a wider scientific audience.",
+    "tier": 3
+  },
+  {
+    "year": 1999,
+    "title": "Page, Moser, Chen, and Dutton publish the electron-transfer ruler",
+    "description": "Protein electron tunneling gains a practical distance-rate law.",
     "tier": 1
   },
   {
     "year": 2000,
-    "title": "Brain decoherence estimates sharpen the debate",
-    "description": "Macroscopic quantum-consciousness models face a quantitative constraint.",
-    "tier": 3
+    "title": "Tegmark decoherence calculation",
+    "description": "Mesoscopic neural position-superposition claims face a quantitative constraint.",
+    "tier": 1
+  },
+  {
+    "year": 2002,
+    "title": "Klinman SLO-1 hydrogen tunneling benchmark",
+    "description": "Temperature-dependent KIEs sharpen the enzyme-tunneling evidence standard.",
+    "tier": 1
   },
   {
     "year": 2007,
-    "title": "Photosynthetic coherence reported",
-    "description": "Two-dimensional spectroscopy gives quantum biology a modern experimental landmark.",
+    "title": "Engel FMO coherence landmark",
+    "description": "Two-dimensional spectra make photosynthetic coherence a flagship quantum-biology case.",
     "tier": 2
   },
   {
-    "year": 2008,
-    "title": "Radical-pair magnetic sensitivity demonstrated",
-    "description": "Spin-selective yields become measurable in a cryptochrome-like system.",
+    "year": 2010,
+    "title": "Polli rhodopsin conical-intersection dynamics",
+    "description": "Ultrafast spectroscopy directly observes medically relevant vision photochemistry.",
     "tier": 1
+  },
+  {
+    "year": 2013,
+    "title": "Buchachenko magnetic isotope effects review",
+    "description": "Magnesium and lithium isotope observations become part of biochemical spin-chemistry debate.",
+    "tier": 2
   },
   {
     "year": 2014,
-    "title": "Orch OR review renews anesthesia claims",
-    "description": "Microtubule quantum models re-enter the medical consciousness debate.",
+    "title": "Engels RF disruption of bird navigation",
+    "description": "Behavioral RF effects strengthen the radical-pair magnetoreception test bed.",
+    "tier": 2
+  },
+  {
+    "year": 2015,
+    "title": "Fisher Posner molecule proposal",
+    "description": "Protected phosphate nuclear spins are proposed as neural qubits.",
     "tier": 3
   },
   {
-    "year": 2017,
-    "title": "Deuterated drugs reach clinical practice",
-    "description": "Isotope effects become a practical medicinal chemistry lever.",
+    "year": 2016,
+    "title": "Usselman magnetic ROS partitioning",
+    "description": "Weak-field spin chemistry is connected to cellular ROS products.",
+    "tier": 2
+  },
+  {
+    "year": 2016,
+    "title": "Barry NV-diamond single-neuron magnetometry",
+    "description": "Diamond quantum defects detect action-potential magnetic fields.",
     "tier": 1
   },
   {
+    "year": 2017,
+    "title": "First deuterated medicine reaches FDA approval",
+    "description": "Kinetic isotope effects become approved clinical pharmacology.",
+    "tier": 1
+  },
+  {
+    "year": 2018,
+    "title": "Boto wearable OPM-MEG",
+    "description": "Room-temperature quantum sensors move MEG toward natural movement and pediatric fit.",
+    "tier": 1
+  },
+  {
+    "year": 2019,
+    "title": "Wang and Kirschvink magnetic EEG report",
+    "description": "Geomagnetic rotations suppress alpha-band EEG in a subset of humans.",
+    "tier": 2
+  },
+  {
+    "year": 2020,
+    "title": "FMO coherence consensus shifts toward vibronic explanations",
+    "description": "The field separates useful vibronic coherence from overbroad quantum-efficiency claims.",
+    "tier": 2
+  },
+  {
+    "year": 2020,
+    "title": "Pooam PEMF cryptochrome mechanism",
+    "description": "Pulsed electromagnetic field biology is linked to cryptochrome and FAD chemistry.",
+    "tier": 2
+  },
+  {
+    "year": 2020,
+    "title": "Barry NV sensitivity roadmap",
+    "description": "Diamond quantum magnetometry gets a detailed medical-sensing optimization path.",
+    "tier": 1
+  },
+  {
+    "year": 2021,
+    "title": "Xu European-robin Cry4 in vitro sensitivity",
+    "description": "Cryptochrome magnetoreception gets a landmark purified-protein experiment.",
+    "tier": 2
+  },
+  {
+    "year": 2021,
+    "title": "Donafenib approval in China",
+    "description": "A deuterated kinase-inhibitor derivative reaches oncology practice.",
+    "tier": 1
+  },
+  {
+    "year": 2021,
+    "title": "Zadeh-Haghighi and Simon lithium radical-pair model",
+    "description": "Lithium isotope pharmacology gains a radical-pair alternative to Posner chemistry.",
+    "tier": 2
+  },
+  {
     "year": 2022,
-    "title": "Open-system DNA proton-transfer models advance",
-    "description": "DNA tunneling claims become more explicitly testable.",
+    "title": "Slocombe open-system DNA proton tunneling",
+    "description": "DNA tautomerization is modeled with biologically embedded quantum dynamics.",
+    "tier": 2
+  },
+  {
+    "year": 2022,
+    "title": "Dextromethorphan-bupropion combination approval",
+    "description": "A non-deuterated metabolic-protection strategy is clarified as adjacent, not isotope pharmacology.",
+    "tier": 1
+  },
+  {
+    "year": 2023,
+    "title": "Kalra microtubule energy diffusion",
+    "description": "Microtubule optical transport becomes experimentally testable.",
+    "tier": 2
+  },
+  {
+    "year": 2023,
+    "title": "Driven cryptochrome amplification theory",
+    "description": "Membrane-anchored radical motion is proposed to narrow the mT-to-microtesla sensitivity gap.",
+    "tier": 2
+  },
+  {
+    "year": 2024,
+    "title": "Babcock-Kurian tryptophan superradiance",
+    "description": "Collective UV emission is reported from tubulin tryptophan networks.",
+    "tier": 2
+  },
+  {
+    "year": 2024,
+    "title": "Wellesley epothilone-B anesthesia experiment",
+    "description": "A microtubule stabilizer delays anesthetic loss of righting reflex in rats.",
+    "tier": 2
+  },
+  {
+    "year": 2024,
+    "title": "Usselman ETF ROS partitioning",
+    "description": "Purified flavoprotein ROS products are measured against radical-pair predictions.",
+    "tier": 1
+  },
+  {
+    "year": 2024,
+    "title": "Compact OPM-MCG cardiac mapping",
+    "description": "Room-temperature quantum sensors move magnetocardiography toward bedside use.",
+    "tier": 1
+  },
+  {
+    "year": 2025,
+    "title": "Posner-relevant lithium isotope ACP experiment",
+    "description": "Lithium isotopes differentially alter calcium-phosphate aggregation in simulated body fluids.",
+    "tier": 2
+  },
+  {
+    "year": 2025,
+    "title": "Wiest Orch-OR neurology review",
+    "description": "The microtubule-consciousness debate is reframed around new optical and anesthetic data.",
+    "tier": 2
+  },
+  {
+    "year": 2025,
+    "title": "Magnetoreception field-strength critique",
+    "description": "A ruling-hypothesis critique warns against overclaiming cryptochrome sensitivity.",
     "tier": 2
   },
   {
     "year": 2026,
     "title": "QuantumBio medicine evidence triage",
-    "description": "Clinical, preclinical, and speculative claims are separated by tiered evidence.",
+    "description": "Clinical, preclinical, and speculative claims are separated by tiered evidence and medical caveats.",
     "tier": 1
   }
 ]

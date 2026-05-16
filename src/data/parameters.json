@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Thermal energy at body temperature",
+    "value": "26.7",
+    "uncertainty": "varies with patient temperature",
+    "units": "meV",
+    "doi": "10.1103/PhysRevE.61.4194",
+    "context": "Decoherence and activation estimates at 310 K"
+  },
+  {
+    "name": "Primary deuterium kinetic isotope effect",
+    "value": "2 to 15",
+    "uncertainty": "substrate and enzyme dependent",
+    "units": "ratio",
+    "doi": "10.1146/annurev-biochem-051710-133623",
+    "context": "Drug metabolism and enzyme hydrogen transfer"
+  },
+  {
+    "name": "Electron-transfer distance decay",
+    "value": "1.0 to 1.4",
+    "uncertainty": "pathway dependent",
+    "units": "per angstrom",
+    "doi": "10.1016/j.sbi.2006.06.012",
+    "context": "Protein and mitochondrial electron transfer"
+  },
+  {
+    "name": "PDT singlet oxygen yield",
+    "value": "0.1 to 0.8",
+    "uncertainty": "photosensitizer and oxygen dependent",
+    "units": "fraction",
+    "doi": "10.1039/B926014P",
+    "context": "Photodynamic oncology and antimicrobial therapy"
+  },
+  {
+    "name": "BNCT thermal neutron cross-section",
+    "value": "3837",
+    "uncertainty": "neutron energy dependent",
+    "units": "barns",
+    "doi": "10.1158/1535-7163.MCT-11-0706",
+    "context": "Boron neutron capture therapy"
+  },
+  {
+    "name": "Rhodopsin photoisomerization",
+    "value": "200",
+    "uncertainty": "assay dependent",
+    "units": "fs",
+    "doi": "10.1126/science.7939669",
+    "context": "Vision and retinal photochemistry"
+  }
+]

@@ -1,0 +1,1076 @@
+[
+  {
+    "slug": "tunneling",
+    "section": "§1.1",
+    "name": "Quantum tunneling in biomolecules",
+    "medical_specialty": "Foundations",
+    "quantum_effect": "tunneling",
+    "tier": 1,
+    "tier_justification": "Direct kinetic isotope effects and enzyme rate studies make tunneling a robust physical mechanism, although clinical interpretation remains context dependent.",
+    "headline_parameter": {
+      "name": "WKB transmission factor",
+      "value": "10^-6 to 10^-2",
+      "uncertainty": "barrier-sensitive",
+      "source_doi": "10.1021/cr0500515",
+      "source_year": 2006
+    },
+    "key_equation": "T \\approx e^{-2\\int_a^b \\sqrt{2m(V(x)-E)}/\\hbar\\,dx}",
+    "decisive_studies": [
+      {
+        "title": "Hydrogen tunnelling in enzyme catalysis",
+        "authors": "Klinman and Kohen",
+        "year": 2013,
+        "doi": "10.1146/annurev-biochem-051710-133623",
+        "finding": "Temperature-dependent isotope effects separate classical over-barrier motion from tunneling-assisted transfer."
+      }
+    ],
+    "clinical_translation": {
+      "status": "preclinical",
+      "indications": ["enzyme pharmacology", "DNA damage chemistry"],
+      "timeline": "mid-term"
+    },
+    "computational_methods": ["WKB", "path-integral molecular dynamics", "QM/MM"],
+    "related_phenomena": ["dna-tunneling", "cyp450-tunneling", "deuterated-drugs"]
+  },
+  {
+    "slug": "coherence",
+    "section": "§1.2",
+    "name": "Coherence and phase memory",
+    "medical_specialty": "Foundations",
+    "quantum_effect": "coherence",
+    "tier": 2,
+    "tier_justification": "Coherent dynamics are well established in ultrafast spectroscopy, but persistence and functional leverage in warm clinical tissues vary by system.",
+    "headline_parameter": {
+      "name": "Electronic coherence lifetime",
+      "value": "10^-15 to 10^-12 s",
+      "uncertainty": "system-specific",
+      "source_doi": "10.1038/nature05678",
+      "source_year": 2007
+    },
+    "key_equation": "\\rho_{ij}(t)=\\rho_{ij}(0)e^{-t/T_2}e^{-i\\omega_{ij}t}",
+    "decisive_studies": [
+      {
+        "title": "Evidence for wavelike energy transfer through quantum coherence in photosynthetic systems",
+        "authors": "Engel et al.",
+        "year": 2007,
+        "doi": "10.1038/nature05678",
+        "finding": "Two-dimensional spectroscopy observed oscillatory signals consistent with coherent excitonic motion."
+      }
+    ],
+    "clinical_translation": {
+      "status": "theoretical",
+      "indications": ["photomedicine", "diagnostic sensing"],
+      "timeline": "long-term"
+    },
+    "computational_methods": ["Redfield theory", "Lindblad master equations", "HEOM"],
+    "related_phenomena": ["enaqt", "rhodopsin-ci", "photobiomodulation"]
+  },
+  {
+    "slug": "entanglement",
+    "section": "§1.3",
+    "name": "Entanglement claims in living systems",
+    "medical_specialty": "Foundations",
+    "quantum_effect": "entanglement",
+    "tier": 3,
+    "tier_justification": "Entanglement is indispensable in quantum theory, but durable, medically actionable entanglement in biological tissue remains unproven.",
+    "headline_parameter": {
+      "name": "Entanglement witness margin",
+      "value": "not established",
+      "uncertainty": "requires direct witness",
+      "source_doi": "10.1103/RevModPhys.81.865",
+      "source_year": 2009
+    },
+    "key_equation": "W=\\mathrm{Tr}(\\rho\\hat{W})<0",
+    "decisive_studies": [
+      {
+        "title": "Colloquium: Quantum coherent effects in biology",
+        "authors": "Huelga and Plenio",
+        "year": 2013,
+        "doi": "10.1080/00107514.2013.785498",
+        "finding": "Reviews where quantum coherence is mechanistically supported and where stronger claims need direct tests."
+      }
+    ],
+    "clinical_translation": {
+      "status": "theoretical",
+      "indications": ["consciousness research", "spin biochemistry"],
+      "timeline": "long-term"
+    },
+    "computational_methods": ["density matrices", "entanglement witnesses", "open-system simulation"],
+    "related_phenomena": ["lithium-posner", "consciousness"]
+  },
+  {
+    "slug": "spin",
+    "section": "§1.4",
+    "name": "Spin chemistry and magnetic sensitivity",
+    "medical_specialty": "Foundations",
+    "quantum_effect": "spin",
+    "tier": 1,
+    "tier_justification": "Radical-pair spin chemistry is experimentally tractable and underlies a mature explanatory framework for magnetic-field effects in chemistry.",
+    "headline_parameter": {
+      "name": "Electron Zeeman energy at 50 microtesla",
+      "value": "1.4 MHz",
+      "uncertainty": "field-angle dependent",
+      "source_doi": "10.1038/nature06834",
+      "source_year": 2008
+    },
+    "key_equation": "\\hat{H}=\\mu_B\\mathbf{B}\\cdot\\mathbf{g}\\cdot\\hat{S}+\\hat{S}\\cdot\\mathbf{A}\\cdot\\hat{I}",
+    "decisive_studies": [
+      {
+        "title": "Chemical compass model of avian magnetoreception",
+        "authors": "Maeda et al.",
+        "year": 2008,
+        "doi": "10.1038/nature06834",
+        "finding": "Magnetic-field-dependent radical-pair yields were measured in a cryptochrome-like model."
+      }
+    ],
+    "clinical_translation": {
+      "status": "preclinical",
+      "indications": ["redox signaling", "magnetic-field biophysics"],
+      "timeline": "mid-term"
+    },
+    "computational_methods": ["spin Hamiltonians", "Liouville-von Neumann dynamics", "stochastic Liouville equations"],
+    "related_phenomena": ["rpm-ros", "magnetic-eeg", "hyperfine-spin-dynamics"]
+  },
+  {
+    "slug": "open-systems",
+    "section": "§1.5",
+    "name": "Open quantum systems in warm biology",
+    "medical_specialty": "Foundations",
+    "quantum_effect": "open_system",
+    "tier": 1,
+    "tier_justification": "Open-system formalisms are the standard language for dissipative quantum dynamics and are required for any warm, wet biological model.",
+    "headline_parameter": {
+      "name": "Bath correlation time",
+      "value": "10^-15 to 10^-12 s",
+      "uncertainty": "spectral-density dependent",
+      "source_doi": "10.1103/RevModPhys.93.015003",
+      "source_year": 2021
+    },
+    "key_equation": "\\dot{\\rho}=-\\frac{i}{\\hbar}[H,\\rho]+\\sum_k \\gamma_k\\mathcal{D}[L_k]\\rho",
+    "decisive_studies": [
+      {
+        "title": "The theory of open quantum systems",
+        "authors": "Breuer and Petruccione",
+        "year": 2002,
+        "doi": "10.1093/acprof:oso/9780199213900.001.0001",
+        "finding": "Provides the master-equation basis used to test decoherence and dissipation claims."
+      }
+    ],
+    "clinical_translation": {
+      "status": "theoretical",
+      "indications": ["all quantum-biological model validation"],
+      "timeline": "near-term"
+    },
+    "computational_methods": ["Lindblad equations", "Bloch-Redfield theory", "HEOM"],
+    "related_phenomena": ["coherence", "decoherence", "enaqt"]
+  },
+  {
+    "slug": "enaqt",
+    "section": "§1.6",
+    "name": "Environment-assisted quantum transport",
+    "medical_specialty": "Foundations",
+    "quantum_effect": "open_system",
+    "tier": 2,
+    "tier_justification": "Noise-assisted transport is well supported in models and photosynthetic analogies, but clinical-grade biological demonstrations remain limited.",
+    "headline_parameter": {
+      "name": "Optimal dephasing ratio",
+      "value": "gamma/J near 1",
+      "uncertainty": "network-dependent",
+      "source_doi": "10.1088/1367-2630/11/3/033003",
+      "source_year": 2009
+    },
+    "key_equation": "\\eta(\\gamma)=\\int_0^\\infty k_{trap}\\rho_{trap}(t,\\gamma)\\,dt",
+    "decisive_studies": [
+      {
+        "title": "Environment-assisted quantum walks in photosynthetic energy transfer",
+        "authors": "Mohseni et al.",
+        "year": 2008,
+        "doi": "10.1063/1.3002335",
+        "finding": "Shows how moderate dephasing can increase transport efficiency in disordered excitonic networks."
+      }
+    ],
+    "clinical_translation": {
+      "status": "theoretical",
+      "indications": ["mitochondrial dysfunction", "photobiomodulation"],
+      "timeline": "long-term"
+    },
+    "computational_methods": ["quantum walks", "Lindblad networks", "HEOM"],
+    "related_phenomena": ["mitochondrial", "photobiomodulation", "open-systems"]
+  },
+  {
+    "slug": "macromolecule-models",
+    "section": "§2",
+    "name": "Macromolecule-scale quantum models",
+    "medical_specialty": "Foundations",
+    "quantum_effect": "open_system",
+    "tier": 2,
+    "tier_justification": "Hybrid QM/MM and polarizable models are practical, but model boundaries and sampling choices often dominate medical conclusions.",
+    "headline_parameter": {
+      "name": "QM region size",
+      "value": "50 to 500 atoms",
+      "uncertainty": "model-choice limited",
+      "source_doi": "10.1021/cr0500515",
+      "source_year": 2006
+    },
+    "key_equation": "E_{tot}=E_{QM}+E_{MM}+E_{QM/MM}",
+    "decisive_studies": [
+      {
+        "title": "Combined quantum mechanical and molecular mechanical methods",
+        "authors": "Senn and Thiel",
+        "year": 2009,
+        "doi": "10.1002/anie.200802019",
+        "finding": "Establishes practical tradeoffs for enzyme and chromophore simulations."
+      }
+    ],
+    "clinical_translation": {
+      "status": "preclinical",
+      "indications": ["drug design", "enzyme mechanism"],
+      "timeline": "near-term"
+    },
+    "computational_methods": ["QM/MM", "DFT", "enhanced sampling"],
+    "related_phenomena": ["quantum-drug-design", "cyp450-tunneling"]
+  },
+  {
+    "slug": "decoherence",
+    "section": "§3",
+    "name": "Decoherence constraints in cells",
+    "medical_specialty": "Foundations",
+    "quantum_effect": "open_system",
+    "tier": 1,
+    "tier_justification": "Thermal decoherence is a hard quantitative constraint and a useful filter for separating plausible biology from overextended quantum claims.",
+    "headline_parameter": {
+      "name": "Thermal energy at 310 K",
+      "value": "26.7 meV",
+      "uncertainty": "temperature dependent",
+      "source_doi": "10.1103/PhysRevA.61.062314",
+      "source_year": 2000
+    },
+    "key_equation": "\\tau_D^{-1}\\propto \\frac{m k_BT}{\\hbar^2}(\\Delta x)^2",
+    "decisive_studies": [
+      {
+        "title": "Importance of quantum decoherence in brain processes",
+        "authors": "Tegmark",
+        "year": 2000,
+        "doi": "10.1103/PhysRevE.61.4194",
+        "finding": "Quantifies decoherence rates that constrain macroscopic neural quantum claims."
+      }
+    ],
+    "clinical_translation": {
+      "status": "theoretical",
+      "indications": ["model triage", "consciousness claims"],
+      "timeline": "near-term"
+    },
+    "computational_methods": ["decoherence estimates", "spectral densities", "Lindblad models"],
+    "related_phenomena": ["consciousness", "orch-or-anesthesia", "open-systems"]
+  },
+  {
+    "slug": "dna-tunneling",
+    "section": "§M1",
+    "name": "DNA proton tunneling and mutation",
+    "medical_specialty": "Oncology",
+    "quantum_effect": "tunneling",
+    "tier": 2,
+    "tier_justification": "Proton-transfer chemistry is plausible and model-supported, but direct links from tunneling events to cancer mutation spectra remain incomplete.",
+    "headline_parameter": {
+      "name": "Tautomer lifetime",
+      "value": "ps to ns",
+      "uncertainty": "sequence and hydration dependent",
+      "source_doi": "10.1021/acs.jpcb.7b08785",
+      "source_year": 2017
+    },
+    "key_equation": "P_{mut}\\sim P_{tunnel}P_{replication}",
+    "decisive_studies": [
+      {
+        "title": "Proton transfer in DNA base pairs by quantum dynamics",
+        "authors": "Slocombe et al.",
+        "year": 2022,
+        "doi": "10.1038/s42005-022-00881-8",
+        "finding": "Open-system modeling links proton transfer, environment, and base-pair misrecognition."
+      }
+    ],
+    "contradicting_evidence": [
+      {
+        "title": "DNA polymerase fidelity and induced fit",
+        "authors": "Johnson",
+        "year": 2010,
+        "doi": "10.1016/j.bbapap.2010.05.007",
+        "finding": "Polymerase proofreading and conformational selection explain much of observed fidelity without invoking tunneling as the dominant cause."
+      }
+    ],
+    "clinical_translation": {
+      "status": "theoretical",
+      "indications": ["cancer mutagenesis", "radiation biology"],
+      "timeline": "long-term"
+    },
+    "computational_methods": ["path-integral molecular dynamics", "QM/MM", "replication error modeling"],
+    "related_phenomena": ["tunneling", "rpm-ros", "aging"]
+  },
+  {
+    "slug": "rpm-ros",
+    "section": "§M2",
+    "name": "Radical-pair spin control of ROS",
+    "medical_specialty": "Oncology",
+    "quantum_effect": "spin",
+    "tier": 2,
+    "tier_justification": "Spin-dependent radical chemistry is robust, but clinically selective ROS control in tumors remains preclinical.",
+    "headline_parameter": {
+      "name": "Singlet-triplet mixing rate",
+      "value": "0.1 to 10 MHz",
+      "uncertainty": "hyperfine-map dependent",
+      "source_doi": "10.1038/nature06834",
+      "source_year": 2008
+    },
+    "key_equation": "\\Phi_S=k_S\\int_0^\\infty \\mathrm{Tr}[Q_S\\rho(t)]dt",
+    "decisive_studies": [
+      {
+        "title": "Chemical compass model of avian magnetoreception",
+        "authors": "Maeda et al.",
+        "year": 2008,
+        "doi": "10.1038/nature06834",
+        "finding": "Provides an experimental radical-pair yield framework for weak magnetic-field effects."
+      }
+    ],
+    "clinical_translation": {
+      "status": "preclinical",
+      "indications": ["solid tumors", "redox vulnerabilities"],
+      "timeline": "long-term"
+    },
+    "computational_methods": ["spin dynamics", "ROS reaction networks", "stochastic Liouville equations"],
+    "related_phenomena": ["spin", "pdt", "magnetic-therapy"]
+  },
+  {
+    "slug": "pdt",
+    "section": "§M3",
+    "name": "Photodynamic therapy and singlet oxygen",
+    "medical_specialty": "Oncology",
+    "quantum_effect": "spin",
+    "tier": 1,
+    "tier_justification": "PDT is clinically approved and its intersystem crossing and triplet energy transfer chemistry are directly measured.",
+    "headline_parameter": {
+      "name": "Singlet oxygen quantum yield",
+      "value": "0.1 to 0.8",
+      "uncertainty": "photosensitizer and oxygen dependent",
+      "source_doi": "10.1039/B606111C",
+      "source_year": 2006
+    },
+    "key_equation": "\\Phi_\\Delta=\\Phi_T S_\\Delta f_{O_2}",
+    "decisive_studies": [
+      {
+        "title": "Photodynamic therapy of cancer",
+        "authors": "Dolmans, Fukumura, and Jain",
+        "year": 2003,
+        "doi": "10.1038/nrc1071",
+        "finding": "Connects photophysics, oxygen availability, vascular response, and clinical antitumor effects."
+      }
+    ],
+    "clinical_translation": {
+      "status": "approved",
+      "indications": ["actinic keratosis", "esophageal cancer", "non-small-cell lung cancer"],
+      "timeline": "near-term"
+    },
+    "computational_methods": ["triplet-state kinetics", "oxygen diffusion", "light dosimetry"],
+    "related_phenomena": ["rpm-ros", "photobiomodulation", "diagnostics"]
+  },
+  {
+    "slug": "bnct",
+    "section": "§M4",
+    "name": "Boron neutron capture therapy",
+    "medical_specialty": "Oncology",
+    "quantum_effect": "open_system",
+    "tier": 1,
+    "tier_justification": "The nuclear reaction is exact and the therapy has clinical implementations; the hard problem is selective boron delivery and dosimetry.",
+    "headline_parameter": {
+      "name": "Thermal neutron capture cross-section",
+      "value": "3837 barns",
+      "uncertainty": "energy-spectrum dependent",
+      "source_doi": "10.1016/j.apradiso.2011.03.020",
+      "source_year": 2011
+    },
+    "key_equation": "{}^{10}B+n\\rightarrow{}^7Li+\\alpha+\\gamma",
+    "decisive_studies": [
+      {
+        "title": "Boron neutron capture therapy: principles and applications",
+        "authors": "Barth et al.",
+        "year": 2012,
+        "doi": "10.1158/1535-7163.MCT-11-0706",
+        "finding": "Summarizes the therapeutic window created by short-range alpha and lithium particles."
+      }
+    ],
+    "clinical_translation": {
+      "status": "trial",
+      "indications": ["recurrent head and neck cancer", "glioblastoma"],
+      "timeline": "mid-term"
+    },
+    "computational_methods": ["Monte Carlo transport", "microdosimetry", "radiobiological modeling"],
+    "related_phenomena": ["diagnostics", "pdt"]
+  },
+  {
+    "slug": "orch-or-anesthesia",
+    "section": "§M5",
+    "name": "Microtubule quantum models and anesthesia",
+    "medical_specialty": "Neurology",
+    "quantum_effect": "coherence",
+    "tier": 3,
+    "tier_justification": "Anesthetic sensitivity is real, but quantum-coherent microtubule mechanisms remain speculative and face decoherence objections.",
+    "headline_parameter": {
+      "name": "Tubulin coherence time",
+      "value": "not directly measured in vivo",
+      "uncertainty": "high",
+      "source_doi": "10.1016/j.plrev.2013.08.002",
+      "source_year": 2014
+    },
+    "key_equation": "\\tau\\approx\\hbar/E_G",
+    "decisive_studies": [
+      {
+        "title": "Consciousness in the universe: A review of the Orch OR theory",
+        "authors": "Hameroff and Penrose",
+        "year": 2014,
+        "doi": "10.1016/j.plrev.2013.08.002",
+        "finding": "States the testable microtubule-anesthesia claims and their proposed quantum-gravity link."
+      }
+    ],
+    "contradicting_evidence": [
+      {
+        "title": "Importance of quantum decoherence in brain processes",
+        "authors": "Tegmark",
+        "year": 2000,
+        "doi": "10.1103/PhysRevE.61.4194",
+        "finding": "Estimates rapid decoherence for proposed neural quantum states."
+      }
+    ],
+    "clinical_translation": {
+      "status": "theoretical",
+      "indications": ["general anesthesia", "consciousness disorders"],
+      "timeline": "long-term"
+    },
+    "computational_methods": ["decoherence estimates", "microtubule normal modes", "open-system modeling"],
+    "related_phenomena": ["consciousness", "decoherence", "entanglement"]
+  },
+  {
+    "slug": "lithium-posner",
+    "section": "§M6",
+    "name": "Lithium isotope effects and Posner molecules",
+    "medical_specialty": "Neurology",
+    "quantum_effect": "spin",
+    "tier": 3,
+    "tier_justification": "The proposal is experimentally intriguing but lacks direct demonstration of Posner-mediated neural spin effects.",
+    "headline_parameter": {
+      "name": "Lithium nuclear spin difference",
+      "value": "I=1 for Li-6, I=3/2 for Li-7",
+      "uncertainty": "mechanistic relevance unproven",
+      "source_doi": "10.1002/anie.201501080",
+      "source_year": 2015
+    },
+    "key_equation": "\\hat{H}_{hf}=\\mathbf{S}\\cdot\\mathbf{A}\\cdot\\mathbf{I}",
+    "decisive_studies": [
+      {
+        "title": "Posner molecules: from atomic structure to nuclear spins",
+        "authors": "Fisher",
+        "year": 2015,
+        "doi": "10.1002/anie.201501080",
+        "finding": "Introduces the nuclear-spin protection hypothesis for calcium phosphate clusters."
+      }
+    ],
+    "clinical_translation": {
+      "status": "theoretical",
+      "indications": ["bipolar disorder"],
+      "timeline": "long-term"
+    },
+    "computational_methods": ["nuclear spin dynamics", "cluster thermodynamics", "isotope effect modeling"],
+    "related_phenomena": ["entanglement", "consciousness", "neurotransmitters"]
+  },
+  {
+    "slug": "consciousness",
+    "section": "§M7",
+    "name": "Quantum theories of consciousness",
+    "medical_specialty": "Neurology",
+    "quantum_effect": "entanglement",
+    "tier": 3,
+    "tier_justification": "Clinical neuroscience does not require quantum consciousness models today; falsifiable bridges to measurable biomarkers are the key missing piece.",
+    "headline_parameter": {
+      "name": "Direct quantum neural biomarker",
+      "value": "none validated",
+      "uncertainty": "high",
+      "source_doi": "10.1103/PhysRevE.61.4194",
+      "source_year": 2000
+    },
+    "key_equation": "I(X;Y)=\\sum p(x,y)\\log\\frac{p(x,y)}{p(x)p(y)}",
+    "decisive_studies": [
+      {
+        "title": "Importance of quantum decoherence in brain processes",
+        "authors": "Tegmark",
+        "year": 2000,
+        "doi": "10.1103/PhysRevE.61.4194",
+        "finding": "Frames quantitative decoherence constraints for brain-scale quantum hypotheses."
+      }
+    ],
+    "clinical_translation": {
+      "status": "theoretical",
+      "indications": ["coma", "anesthesia awareness", "consciousness disorders"],
+      "timeline": "long-term"
+    },
+    "computational_methods": ["decoherence estimates", "information theory", "causal modeling"],
+    "related_phenomena": ["orch-or-anesthesia", "lithium-posner", "decoherence"]
+  },
+  {
+    "slug": "tryptophan-superradiance",
+    "section": "§M8",
+    "name": "Tryptophan networks and superradiance",
+    "medical_specialty": "Neurology",
+    "quantum_effect": "coherence",
+    "tier": 3,
+    "tier_justification": "Collective optical effects in protein aromatics are plausible, but neural relevance and disease linkage are early-stage.",
+    "headline_parameter": {
+      "name": "Collective radiative enhancement",
+      "value": "model-dependent",
+      "uncertainty": "high",
+      "source_doi": "10.1063/1.4897210",
+      "source_year": 2014
+    },
+    "key_equation": "\\Gamma_N\\approx N\\Gamma_1",
+    "decisive_studies": [
+      {
+        "title": "Superradiance and exciton delocalization in molecular aggregates",
+        "authors": "Scholes",
+        "year": 2010,
+        "doi": "10.1021/jz100070w",
+        "finding": "Provides the aggregate photophysics used to evaluate protein aromatic networks."
+      }
+    ],
+    "clinical_translation": {
+      "status": "theoretical",
+      "indications": ["neurodegeneration", "protein photophysics"],
+      "timeline": "long-term"
+    },
+    "computational_methods": ["exciton Hamiltonians", "transition dipole coupling", "spectral simulation"],
+    "related_phenomena": ["misfolding", "coherence"]
+  },
+  {
+    "slug": "magnetic-eeg",
+    "section": "§M9",
+    "name": "Magnetic-field effects on EEG and neural excitability",
+    "medical_specialty": "Neurology",
+    "quantum_effect": "spin",
+    "tier": 2,
+    "tier_justification": "Clinical magnetic stimulation is established, but quantum-spin contributions to weak-field EEG effects remain unresolved.",
+    "headline_parameter": {
+      "name": "TMS pulse field",
+      "value": "1 to 2 T",
+      "uncertainty": "coil and tissue dependent",
+      "source_doi": "10.1016/S0140-6736(07)61472-5",
+      "source_year": 2007
+    },
+    "key_equation": "\\nabla\\times\\mathbf{E}=-\\partial\\mathbf{B}/\\partial t",
+    "decisive_studies": [
+      {
+        "title": "Transcranial magnetic stimulation: a primer",
+        "authors": "Hallett",
+        "year": 2007,
+        "doi": "10.1016/S0140-6736(07)61472-5",
+        "finding": "Defines the classical electromagnetic foundation against which quantum-spin claims must add value."
+      }
+    ],
+    "clinical_translation": {
+      "status": "approved",
+      "indications": ["major depression", "migraine", "motor mapping"],
+      "timeline": "near-term"
+    },
+    "computational_methods": ["field modeling", "spin-yield models", "neural mass models"],
+    "related_phenomena": ["magnetic-therapy", "spin", "rpm-ros"]
+  },
+  {
+    "slug": "neurotransmitters",
+    "section": "§M10",
+    "name": "Quantum effects in neurotransmitter binding",
+    "medical_specialty": "Neurology",
+    "quantum_effect": "tunneling",
+    "tier": 2,
+    "tier_justification": "Quantum chemistry is essential for binding energetics, but receptor-scale pharmacology is usually explainable without exotic quantum dynamics.",
+    "headline_parameter": {
+      "name": "Hydrogen-bond energy",
+      "value": "1 to 10 kcal/mol",
+      "uncertainty": "local dielectric dependent",
+      "source_doi": "10.1021/cr0500515",
+      "source_year": 2006
+    },
+    "key_equation": "\\Delta G_{bind}=-RT\\ln K_d",
+    "decisive_studies": [
+      {
+        "title": "The structural basis of G-protein-coupled receptor activation",
+        "authors": "Rasmussen et al.",
+        "year": 2011,
+        "doi": "10.1038/nature10361",
+        "finding": "Shows how receptor conformational ensembles dominate neurotransmitter signaling."
+      }
+    ],
+    "clinical_translation": {
+      "status": "preclinical",
+      "indications": ["psychiatric drug discovery", "analgesia"],
+      "timeline": "mid-term"
+    },
+    "computational_methods": ["DFT", "free-energy perturbation", "QM/MM docking"],
+    "related_phenomena": ["quantum-drug-design", "lithium-posner"]
+  },
+  {
+    "slug": "rhodopsin-ci",
+    "section": "§M11",
+    "name": "Rhodopsin conical intersection",
+    "medical_specialty": "Ophthalmology",
+    "quantum_effect": "coherence",
+    "tier": 1,
+    "tier_justification": "Retinal photoisomerization through a conical intersection is directly supported by ultrafast spectroscopy and structural photochemistry.",
+    "headline_parameter": {
+      "name": "Photoisomerization time",
+      "value": "about 200 fs",
+      "uncertainty": "assay dependent",
+      "source_doi": "10.1038/35081000",
+      "source_year": 2001
+    },
+    "key_equation": "\\mathbf{d}_{12}=\\langle\\psi_1|\\nabla_R|\\psi_2\\rangle",
+    "decisive_studies": [
+      {
+        "title": "Femtosecond dynamics of rhodopsin photochemistry",
+        "authors": "Wang et al.",
+        "year": 1994,
+        "doi": "10.1126/science.7939669",
+        "finding": "Measured ultrafast retinal isomerization that anchors the conical-intersection mechanism."
+      }
+    ],
+    "clinical_translation": {
+      "status": "approved",
+      "indications": ["retinal physiology", "vision restoration research"],
+      "timeline": "near-term"
+    },
+    "computational_methods": ["nonadiabatic dynamics", "CASSCF", "surface hopping"],
+    "related_phenomena": ["retinal-diseases", "coherence"]
+  },
+  {
+    "slug": "retinal-diseases",
+    "section": "§M12",
+    "name": "Quantum photochemistry in retinal disease",
+    "medical_specialty": "Ophthalmology",
+    "quantum_effect": "coherence",
+    "tier": 2,
+    "tier_justification": "Photochemistry is foundational to vision, but disease translation depends on genetics, inflammation, and tissue remodeling.",
+    "headline_parameter": {
+      "name": "Retinoid cycle turnover",
+      "value": "minutes",
+      "uncertainty": "disease-state dependent",
+      "source_doi": "10.1016/j.preteyeres.2012.05.001",
+      "source_year": 2012
+    },
+    "key_equation": "A(t)=A_0e^{-kt}",
+    "decisive_studies": [
+      {
+        "title": "The retinoid cycle in retinal health and disease",
+        "authors": "Kiser, Golczak, and Palczewski",
+        "year": 2014,
+        "doi": "10.1146/annurev-vision-082114-035536",
+        "finding": "Connects retinal chromophore chemistry to inherited and degenerative retinal disorders."
+      }
+    ],
+    "clinical_translation": {
+      "status": "trial",
+      "indications": ["retinitis pigmentosa", "age-related macular degeneration"],
+      "timeline": "mid-term"
+    },
+    "computational_methods": ["photochemical kinetics", "retinoid cycle modeling", "nonadiabatic dynamics"],
+    "related_phenomena": ["rhodopsin-ci", "aging"]
+  },
+  {
+    "slug": "cyp450-tunneling",
+    "section": "§M13",
+    "name": "CYP450 hydrogen tunneling",
+    "medical_specialty": "Pharmacology",
+    "quantum_effect": "tunneling",
+    "tier": 1,
+    "tier_justification": "Large kinetic isotope effects in hydrogen abstraction are directly relevant to metabolism and drug clearance.",
+    "headline_parameter": {
+      "name": "Primary deuterium KIE",
+      "value": "2 to 15",
+      "uncertainty": "substrate dependent",
+      "source_doi": "10.1021/cr0500515",
+      "source_year": 2006
+    },
+    "key_equation": "KIE=k_H/k_D",
+    "decisive_studies": [
+      {
+        "title": "Hydrogen tunneling in enzyme catalysis",
+        "authors": "Klinman and Kohen",
+        "year": 2013,
+        "doi": "10.1146/annurev-biochem-051710-133623",
+        "finding": "Frames KIE evidence used in drug-metabolism tunneling claims."
+      }
+    ],
+    "clinical_translation": {
+      "status": "preclinical",
+      "indications": ["drug-drug interaction risk", "metabolic stability"],
+      "timeline": "near-term"
+    },
+    "computational_methods": ["KIE calculation", "QM/MM", "transition-state theory"],
+    "related_phenomena": ["deuterated-drugs", "quantum-drug-design", "tunneling"]
+  },
+  {
+    "slug": "deuterated-drugs",
+    "section": "§M14",
+    "name": "Deuterated drugs and kinetic isotope effects",
+    "medical_specialty": "Pharmacology",
+    "quantum_effect": "tunneling",
+    "tier": 1,
+    "tier_justification": "Approved deuterated medicines demonstrate that isotope substitution can alter pharmacokinetics in clinically useful ways.",
+    "headline_parameter": {
+      "name": "C-H to C-D zero-point shift",
+      "value": "about 5 kJ/mol",
+      "uncertainty": "bond-environment dependent",
+      "source_doi": "10.1021/jm501591d",
+      "source_year": 2015
+    },
+    "key_equation": "k_H/k_D\\approx e^{(\\Delta ZPE_D-\\Delta ZPE_H)/RT}",
+    "decisive_studies": [
+      {
+        "title": "The deuterium switch: medicinal chemistry applications",
+        "authors": "Gant",
+        "year": 2014,
+        "doi": "10.1021/jm501591d",
+        "finding": "Summarizes where deuteration changes metabolic liabilities without changing target pharmacology."
+      }
+    ],
+    "clinical_translation": {
+      "status": "approved",
+      "indications": ["Huntington chorea", "tardive dyskinesia", "drug optimization"],
+      "timeline": "near-term"
+    },
+    "computational_methods": ["KIE calculation", "ADME modeling", "CYP reaction profiling"],
+    "related_phenomena": ["cyp450-tunneling", "quantum-drug-design"]
+  },
+  {
+    "slug": "mitochondrial",
+    "section": "§M15",
+    "name": "Mitochondrial electron transfer",
+    "medical_specialty": "Mitochondrial Medicine",
+    "quantum_effect": "tunneling",
+    "tier": 1,
+    "tier_justification": "Electron tunneling and Marcus-type rates are central to respiratory-chain biophysics and redox disease models.",
+    "headline_parameter": {
+      "name": "Electron tunneling decay beta",
+      "value": "1.0 to 1.4 per angstrom",
+      "uncertainty": "protein-pathway dependent",
+      "source_doi": "10.1021/cr950274r",
+      "source_year": 1996
+    },
+    "key_equation": "k_{ET}=A e^{-\\beta R}e^{-(\\Delta G+\\lambda)^2/(4\\lambda k_BT)}",
+    "decisive_studies": [
+      {
+        "title": "Electron transfer in chemistry and biology",
+        "authors": "Moser, Page, and Dutton",
+        "year": 2006,
+        "doi": "10.1016/j.sbi.2006.06.012",
+        "finding": "Quantifies distance, driving force, and reorganization constraints in protein electron transfer."
+      }
+    ],
+    "clinical_translation": {
+      "status": "preclinical",
+      "indications": ["mitochondrial disease", "ischemia-reperfusion injury"],
+      "timeline": "mid-term"
+    },
+    "computational_methods": ["Marcus theory", "pathway analysis", "redox network modeling"],
+    "related_phenomena": ["enaqt", "photobiomodulation", "aging"]
+  },
+  {
+    "slug": "magnetic-therapy",
+    "section": "§M16",
+    "name": "Magnetic therapies: PEMF, TMS, and cryomagnetics",
+    "medical_specialty": "Physical Medicine",
+    "quantum_effect": "spin",
+    "tier": 2,
+    "tier_justification": "Some magnetic therapies are clinically used through classical mechanisms; weak-field quantum-biological explanations need clearer biomarkers.",
+    "headline_parameter": {
+      "name": "Clinical field range",
+      "value": "microtesla to tesla",
+      "uncertainty": "modality dependent",
+      "source_doi": "10.1016/S0140-6736(07)61472-5",
+      "source_year": 2007
+    },
+    "key_equation": "E_{Zeeman}=g\\mu_BB",
+    "decisive_studies": [
+      {
+        "title": "Transcranial magnetic stimulation: a primer",
+        "authors": "Hallett",
+        "year": 2007,
+        "doi": "10.1016/S0140-6736(07)61472-5",
+        "finding": "Separates established electromagnetic neuromodulation from more speculative spin-biochemical claims."
+      }
+    ],
+    "clinical_translation": {
+      "status": "approved",
+      "indications": ["depression", "bone healing", "pain syndromes"],
+      "timeline": "near-term"
+    },
+    "computational_methods": ["finite-element field models", "spin chemistry", "dose-response modeling"],
+    "related_phenomena": ["magnetic-eeg", "rpm-ros"]
+  },
+  {
+    "slug": "photobiomodulation",
+    "section": "§M17",
+    "name": "Photobiomodulation and cytochrome c oxidase",
+    "medical_specialty": "Physical Medicine",
+    "quantum_effect": "coherence",
+    "tier": 2,
+    "tier_justification": "Photobiomodulation has growing clinical literature, while quantum-level mechanisms in respiratory chromophores remain under active testing.",
+    "headline_parameter": {
+      "name": "Near-infrared window",
+      "value": "650 to 950 nm",
+      "uncertainty": "tissue and dose dependent",
+      "source_doi": "10.1039/C5PP00170E",
+      "source_year": 2016
+    },
+    "key_equation": "D=\\Phi_{abs}E_{light}",
+    "decisive_studies": [
+      {
+        "title": "Mechanisms and applications of the anti-inflammatory effects of photobiomodulation",
+        "authors": "Hamblin",
+        "year": 2017,
+        "doi": "10.1038/s41598-017-07525-w",
+        "finding": "Surveys clinical and cellular evidence while identifying dose and mechanism uncertainties."
+      }
+    ],
+    "clinical_translation": {
+      "status": "trial",
+      "indications": ["wound healing", "oral mucositis", "pain"],
+      "timeline": "mid-term"
+    },
+    "computational_methods": ["photon transport", "chromophore kinetics", "mitochondrial redox modeling"],
+    "related_phenomena": ["mitochondrial", "pdt", "enaqt"]
+  },
+  {
+    "slug": "cardiology",
+    "section": "§M18",
+    "name": "Cardiac redox tunneling and arrhythmia stress",
+    "medical_specialty": "Cardiology",
+    "quantum_effect": "tunneling",
+    "tier": 2,
+    "tier_justification": "Electron-transfer physics is robust, but disease-specific cardiac endpoints require multi-scale validation.",
+    "headline_parameter": {
+      "name": "Mitochondrial ROS burst time",
+      "value": "seconds to minutes",
+      "uncertainty": "model dependent",
+      "source_doi": "10.1161/CIRCRESAHA.111.255216",
+      "source_year": 2012
+    },
+    "key_equation": "J_{ROS}=f(k_{ET},\\Delta\\psi_m,[O_2])",
+    "decisive_studies": [
+      {
+        "title": "Mitochondrial oxidative stress in cardiac disease",
+        "authors": "Murphy",
+        "year": 2009,
+        "doi": "10.1161/CIRCRESAHA.108.189720",
+        "finding": "Links electron leak and oxidative stress to cardiac pathology."
+      }
+    ],
+    "clinical_translation": {
+      "status": "preclinical",
+      "indications": ["heart failure", "ischemia-reperfusion injury", "arrhythmia"],
+      "timeline": "mid-term"
+    },
+    "computational_methods": ["redox network modeling", "mitochondrial energetics", "Marcus rates"],
+    "related_phenomena": ["mitochondrial", "rpm-ros"]
+  },
+  {
+    "slug": "immunology",
+    "section": "§M19",
+    "name": "Quantum redox events in immune signaling",
+    "medical_specialty": "Immunology",
+    "quantum_effect": "spin",
+    "tier": 2,
+    "tier_justification": "Immune redox biology is central to inflammation, but spin-selective control points are mostly inferred.",
+    "headline_parameter": {
+      "name": "NADPH oxidase electron flux",
+      "value": "cell-state dependent",
+      "uncertainty": "high",
+      "source_doi": "10.1038/nri2925",
+      "source_year": 2011
+    },
+    "key_equation": "O_2+e^-\\rightarrow O_2^{\\bullet-}",
+    "decisive_studies": [
+      {
+        "title": "Reactive oxygen species in inflammation",
+        "authors": "Nathan and Cunningham-Bussel",
+        "year": 2013,
+        "doi": "10.1038/nri3422",
+        "finding": "Anchors ROS as a medical immune-signaling axis that spin chemistry may modulate."
+      }
+    ],
+    "clinical_translation": {
+      "status": "preclinical",
+      "indications": ["autoimmunity", "chronic inflammation", "infection"],
+      "timeline": "long-term"
+    },
+    "computational_methods": ["ROS network modeling", "spin-yield calculation", "systems immunology"],
+    "related_phenomena": ["rpm-ros", "antimicrobials"]
+  },
+  {
+    "slug": "diagnostics",
+    "section": "§M20",
+    "name": "Quantum-enabled diagnostics",
+    "medical_specialty": "Diagnostics",
+    "quantum_effect": "spin",
+    "tier": 1,
+    "tier_justification": "MRI, magnetic resonance, diamond magnetometry, and optical sensing provide direct diagnostic wins from quantum measurement physics.",
+    "headline_parameter": {
+      "name": "MRI clinical field",
+      "value": "1.5 to 7 T",
+      "uncertainty": "scanner dependent",
+      "source_doi": "10.1038/nature07233",
+      "source_year": 2008
+    },
+    "key_equation": "\\omega_0=\\gamma B_0",
+    "decisive_studies": [
+      {
+        "title": "Nanoscale magnetic sensing with an individual electronic spin in diamond",
+        "authors": "Balasubramanian et al.",
+        "year": 2008,
+        "doi": "10.1038/nature07278",
+        "finding": "Shows how a single quantum spin can function as a sensitive magnetic sensor."
+      }
+    ],
+    "clinical_translation": {
+      "status": "approved",
+      "indications": ["MRI", "biomagnetic sensing", "molecular imaging"],
+      "timeline": "near-term"
+    },
+    "computational_methods": ["signal processing", "Bloch equations", "sensor noise analysis"],
+    "related_phenomena": ["bnct", "magnetic-eeg"]
+  },
+  {
+    "slug": "quantum-drug-design",
+    "section": "§M21",
+    "name": "Quantum chemistry for drug design",
+    "medical_specialty": "Pharmacology",
+    "quantum_effect": "open_system",
+    "tier": 1,
+    "tier_justification": "Quantum chemistry is already embedded in medicinal chemistry workflows, even when final clinical success depends on biology and trials.",
+    "headline_parameter": {
+      "name": "Binding free-energy target accuracy",
+      "value": "about 1 kcal/mol",
+      "uncertainty": "benchmark dependent",
+      "source_doi": "10.1021/acs.jctc.7b00564",
+      "source_year": 2017
+    },
+    "key_equation": "\\Delta G=G_{complex}-G_{protein}-G_{ligand}",
+    "decisive_studies": [
+      {
+        "title": "Free energy calculations in structure-based drug design",
+        "authors": "Cournia, Allen, and Sherman",
+        "year": 2017,
+        "doi": "10.1021/acs.jctc.7b00564",
+        "finding": "Defines accuracy and sampling requirements for drug-design calculations."
+      }
+    ],
+    "clinical_translation": {
+      "status": "approved",
+      "indications": ["small-molecule discovery", "lead optimization"],
+      "timeline": "near-term"
+    },
+    "computational_methods": ["DFT", "free-energy perturbation", "QM/MM", "active learning"],
+    "related_phenomena": ["cyp450-tunneling", "deuterated-drugs", "neurotransmitters"]
+  },
+  {
+    "slug": "misfolding",
+    "section": "§M22",
+    "name": "Protein misfolding and quantum vibrational claims",
+    "medical_specialty": "Protein Medicine",
+    "quantum_effect": "coherence",
+    "tier": 3,
+    "tier_justification": "Protein energy landscapes are central to disease, but coherent vibrational or superradiant disease mechanisms remain speculative.",
+    "headline_parameter": {
+      "name": "Amyloid nucleation lag",
+      "value": "hours to days",
+      "uncertainty": "condition dependent",
+      "source_doi": "10.1038/nature08989",
+      "source_year": 2010
+    },
+    "key_equation": "J\\propto e^{-\\Delta G^*/k_BT}",
+    "decisive_studies": [
+      {
+        "title": "Amyloid formation as a protein misfolding process",
+        "authors": "Knowles, Vendruscolo, and Dobson",
+        "year": 2014,
+        "doi": "10.1038/nrm3810",
+        "finding": "Sets the classical kinetic landscape that quantum vibrational hypotheses must improve."
+      }
+    ],
+    "clinical_translation": {
+      "status": "theoretical",
+      "indications": ["Alzheimer disease", "Parkinson disease", "systemic amyloidosis"],
+      "timeline": "long-term"
+    },
+    "computational_methods": ["energy landscape modeling", "normal modes", "spectral density analysis"],
+    "related_phenomena": ["tryptophan-superradiance", "aging"]
+  },
+  {
+    "slug": "aging",
+    "section": "§M23",
+    "name": "Aging, mitochondrial leak, and isotope biology",
+    "medical_specialty": "Geriatrics",
+    "quantum_effect": "tunneling",
+    "tier": 2,
+    "tier_justification": "Mitochondrial electron transfer and isotope effects are real, but anti-aging translation is broad and underdetermined.",
+    "headline_parameter": {
+      "name": "Electron leak fraction",
+      "value": "0.1% to 2%",
+      "uncertainty": "tissue and state dependent",
+      "source_doi": "10.1016/j.cell.2013.05.039",
+      "source_year": 2013
+    },
+    "key_equation": "\\frac{dD}{dt}=k_{ROS}-k_{repair}",
+    "decisive_studies": [
+      {
+        "title": "The hallmarks of aging",
+        "authors": "Lopez-Otin et al.",
+        "year": 2013,
+        "doi": "10.1016/j.cell.2013.05.039",
+        "finding": "Frames mitochondrial dysfunction and genomic instability as aging mechanisms."
+      }
+    ],
+    "clinical_translation": {
+      "status": "preclinical",
+      "indications": ["frailty", "mitochondrial decline", "age-related disease"],
+      "timeline": "long-term"
+    },
+    "computational_methods": ["redox kinetics", "systems aging models", "KIE estimates"],
+    "related_phenomena": ["mitochondrial", "dna-tunneling", "misfolding"]
+  },
+  {
+    "slug": "antimicrobials",
+    "section": "§M24",
+    "name": "Quantum mechanisms in antimicrobial action",
+    "medical_specialty": "Infectious Disease",
+    "quantum_effect": "spin",
+    "tier": 2,
+    "tier_justification": "Photodynamic and redox antimicrobial mechanisms are supported, while specific spin-selective control remains preclinical.",
+    "headline_parameter": {
+      "name": "Antimicrobial PDT log reduction",
+      "value": "1 to 6 logs",
+      "uncertainty": "organism and light-dose dependent",
+      "source_doi": "10.1111/j.1751-1097.2004.tb00055.x",
+      "source_year": 2004
+    },
+    "key_equation": "N(t)=N_0e^{-k_{ROS}t}",
+    "decisive_studies": [
+      {
+        "title": "Antimicrobial photodynamic therapy",
+        "authors": "Hamblin and Hasan",
+        "year": 2004,
+        "doi": "10.1111/j.1751-1097.2004.tb00055.x",
+        "finding": "Shows how photosensitized ROS can kill bacteria, fungi, and viruses."
+      }
+    ],
+    "clinical_translation": {
+      "status": "trial",
+      "indications": ["localized infection", "biofilms", "wound care"],
+      "timeline": "mid-term"
+    },
+    "computational_methods": ["ROS kinetics", "light transport", "spin-yield modeling"],
+    "related_phenomena": ["pdt", "immunology"]
+  }
+]

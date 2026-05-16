@@ -1,0 +1,1337 @@
+[
+  {
+    "term": "Adiabatic surface",
+    "definition": "A potential-energy surface obtained when electronic states adjust instantaneously to nuclear geometry.",
+    "related": ["conical intersection", "rhodopsin"]
+  },
+  {
+    "term": "Born-Oppenheimer approximation",
+    "definition": "The separation of fast electronic motion from slower nuclear motion.",
+    "related": ["nonadiabatic dynamics", "QM/MM"]
+  },
+  {
+    "term": "Coherence",
+    "definition": "A fixed phase relationship between components of a quantum state.",
+    "related": ["decoherence", "density matrix"]
+  },
+  {
+    "term": "Conical intersection",
+    "definition": "A molecular geometry where two electronic states become degenerate and nonadiabatic transitions are efficient.",
+    "related": ["rhodopsin", "surface hopping"]
+  },
+  {
+    "term": "Decoherence",
+    "definition": "Loss of observable phase relationships through coupling to environmental degrees of freedom.",
+    "related": ["open quantum system", "density matrix"]
+  },
+  {
+    "term": "Density matrix",
+    "definition": "A representation of quantum states that handles mixtures, coherence, and dissipation.",
+    "related": ["Lindblad equation", "open quantum system"]
+  },
+  {
+    "term": "DFT",
+    "definition": "Density functional theory, an electronic-structure method commonly used in chemistry and materials modeling.",
+    "related": ["drug design", "QM/MM"]
+  },
+  {
+    "term": "Entanglement witness",
+    "definition": "An observable that can certify entanglement when its measured value crosses a defined bound.",
+    "related": ["entanglement", "decoherence"]
+  },
+  {
+    "term": "Hyperfine coupling",
+    "definition": "Interaction between electron and nuclear magnetic moments that drives radical-pair spin mixing.",
+    "related": ["radical pair", "spin chemistry"]
+  },
+  {
+    "term": "Kinetic isotope effect",
+    "definition": "A rate change caused by substituting one isotope for another, often hydrogen with deuterium.",
+    "related": ["tunneling", "deuterated drug"]
+  },
+  {
+    "term": "Lindblad equation",
+    "definition": "A master equation for Markovian open quantum systems.",
+    "related": ["open quantum system", "decoherence"]
+  },
+  {
+    "term": "Marcus theory",
+    "definition": "A theory connecting electron-transfer rates to driving force and reorganization energy.",
+    "related": ["electron transfer", "mitochondria"]
+  },
+  {
+    "term": "Nonadiabatic dynamics",
+    "definition": "Nuclear motion coupled to transitions between electronic states.",
+    "related": ["rhodopsin", "conical intersection"]
+  },
+  {
+    "term": "Open quantum system",
+    "definition": "A quantum system that exchanges energy or information with an environment.",
+    "related": ["decoherence", "Lindblad equation"]
+  },
+  {
+    "term": "Photodynamic therapy",
+    "definition": "A treatment using light-activated photosensitizers to produce cytotoxic reactive oxygen species.",
+    "related": ["singlet oxygen", "oncology"]
+  },
+  {
+    "term": "QM/MM",
+    "definition": "A hybrid simulation method treating an active region quantum mechanically and the surrounding system classically.",
+    "related": ["enzyme catalysis", "drug design"]
+  },
+  {
+    "term": "Radical pair",
+    "definition": "A pair of radicals whose electron spins can interconvert between singlet and triplet states.",
+    "related": ["spin chemistry", "ROS"]
+  },
+  {
+    "term": "Reorganization energy",
+    "definition": "The energetic cost of rearranging molecular and solvent coordinates during electron transfer.",
+    "related": ["Marcus theory", "electron transfer"]
+  },
+  {
+    "term": "Singlet oxygen",
+    "definition": "An electronically excited form of oxygen central to photodynamic therapy.",
+    "related": ["PDT", "ROS"]
+  },
+  {
+    "term": "WKB approximation",
+    "definition": "A semiclassical method for estimating tunneling probability through a barrier.",
+    "related": ["tunneling", "barrier"]
+  },
+  {
+    "term": "Absorption cross-section",
+    "definition": "A measure of how strongly a molecule or nucleus captures incident radiation.",
+    "related": ["photochemistry", "BNCT"]
+  },
+  {
+    "term": "Active site",
+    "definition": "The enzyme region where substrate binding and chemical transformation occur.",
+    "related": ["QM/MM", "tunneling"]
+  },
+  {
+    "term": "Alpha particle",
+    "definition": "A helium nucleus emitted in selected nuclear reactions, including boron neutron capture.",
+    "related": ["BNCT", "radiobiology"]
+  },
+  {
+    "term": "Anisotropic g-tensor",
+    "definition": "Direction-dependent electron magnetic response used in spin Hamiltonians.",
+    "related": ["spin chemistry", "radical pair"]
+  },
+  {
+    "term": "Arrhenius plot",
+    "definition": "A temperature-rate plot used to separate activation barriers from tunneling behavior.",
+    "related": ["KIE", "enzyme catalysis"]
+  },
+  {
+    "term": "Autocorrelation function",
+    "definition": "A measure of how a fluctuating variable remains similar to itself over time.",
+    "related": ["spectral density", "open systems"]
+  },
+  {
+    "term": "Bacteriochlorophyll",
+    "definition": "A photosynthetic pigment used in model systems for excitonic transport.",
+    "related": ["coherence", "ENAQT"]
+  },
+  {
+    "term": "Bath",
+    "definition": "The environmental degrees of freedom coupled to a quantum system.",
+    "related": ["open quantum system", "decoherence"]
+  },
+  {
+    "term": "Bath correlation time",
+    "definition": "The timescale over which environmental fluctuations remain correlated.",
+    "related": ["Lindblad equation", "HEOM"]
+  },
+  {
+    "term": "Bioorthogonal chemistry",
+    "definition": "Reactions designed to occur in biological systems without disrupting native chemistry.",
+    "related": ["diagnostics", "drug design"]
+  },
+  {
+    "term": "Bloch equations",
+    "definition": "Classical equations describing magnetization dynamics in magnetic resonance.",
+    "related": ["MRI", "spin"]
+  },
+  {
+    "term": "Boron carrier",
+    "definition": "A molecule intended to concentrate boron-10 in target tumor cells.",
+    "related": ["BNCT", "oncology"]
+  },
+  {
+    "term": "Boron-10",
+    "definition": "The isotope that captures thermal neutrons in boron neutron capture therapy.",
+    "related": ["BNCT", "nuclear reaction"]
+  },
+  {
+    "term": "Boundary condition",
+    "definition": "A constraint imposed on a model at a spatial, energetic, or temporal edge.",
+    "related": ["simulation", "transport"]
+  },
+  {
+    "term": "Carbon-deuterium bond",
+    "definition": "A chemical bond often stronger against metabolic cleavage than a carbon-hydrogen bond.",
+    "related": ["deuterated drug", "KIE"]
+  },
+  {
+    "term": "Carrier frequency",
+    "definition": "The central oscillation frequency used to drive or observe a resonant system.",
+    "related": ["magnetic resonance", "spectroscopy"]
+  },
+  {
+    "term": "CASSCF",
+    "definition": "Complete active space self-consistent field, a method for multi-state electronic structure.",
+    "related": ["rhodopsin", "conical intersection"]
+  },
+  {
+    "term": "Charge recombination",
+    "definition": "Return of separated charges to a neutral or lower-energy state.",
+    "related": ["radical pair", "photochemistry"]
+  },
+  {
+    "term": "Charge transfer",
+    "definition": "Movement of electronic charge between molecular sites.",
+    "related": ["electron transfer", "Marcus theory"]
+  },
+  {
+    "term": "Chemical shielding",
+    "definition": "Local electronic protection of a nucleus from an applied magnetic field.",
+    "related": ["NMR", "MRI"]
+  },
+  {
+    "term": "Chromophore",
+    "definition": "A molecular group that absorbs light and initiates photochemical response.",
+    "related": ["rhodopsin", "PDT"]
+  },
+  {
+    "term": "Clinical endpoint",
+    "definition": "A patient-centered outcome used to judge whether an intervention works.",
+    "related": ["translation", "trial"]
+  },
+  {
+    "term": "Coherent artifact",
+    "definition": "A signal that resembles coherence but arises from instrumentation or analysis.",
+    "related": ["spectroscopy", "controls"]
+  },
+  {
+    "term": "Collapse operator",
+    "definition": "A Lindblad-model operator representing a dissipative process.",
+    "related": ["open systems", "decoherence"]
+  },
+  {
+    "term": "Collision quenching",
+    "definition": "Loss of excited-state energy through molecular collisions.",
+    "related": ["singlet oxygen", "PDT"]
+  },
+  {
+    "term": "Complex I",
+    "definition": "The first respiratory-chain complex and a major mitochondrial redox site.",
+    "related": ["mitochondria", "electron transfer"]
+  },
+  {
+    "term": "Configuration interaction",
+    "definition": "An electronic-structure method that mixes multiple electron configurations.",
+    "related": ["CASSCF", "photochemistry"]
+  },
+  {
+    "term": "Control group",
+    "definition": "A comparison group used to separate treatment effects from background variation.",
+    "related": ["clinical evidence", "trial"]
+  },
+  {
+    "term": "Cryomagnetics",
+    "definition": "Medical or experimental use of strong magnetic systems often requiring low temperatures.",
+    "related": ["magnetic therapy", "diagnostics"]
+  },
+  {
+    "term": "Cryptochrome",
+    "definition": "A flavoprotein family implicated in circadian biology and radical-pair magnetosensitivity.",
+    "related": ["radical pair", "spin chemistry"]
+  },
+  {
+    "term": "CYP450",
+    "definition": "A cytochrome P450 enzyme family central to drug metabolism.",
+    "related": ["pharmacology", "tunneling"]
+  },
+  {
+    "term": "Dark toxicity",
+    "definition": "Photosensitizer toxicity in the absence of activating light.",
+    "related": ["PDT", "safety"]
+  },
+  {
+    "term": "Dephasing",
+    "definition": "Loss of phase relation without necessarily exchanging energy.",
+    "related": ["coherence", "T2"]
+  },
+  {
+    "term": "Deuteration",
+    "definition": "Replacement of hydrogen atoms with deuterium to alter bond vibration and kinetics.",
+    "related": ["KIE", "deuterated drug"]
+  },
+  {
+    "term": "Diffusion limit",
+    "definition": "A rate ceiling set by how quickly reactants encounter each other.",
+    "related": ["PDT", "enzyme kinetics"]
+  },
+  {
+    "term": "Dipole coupling",
+    "definition": "Interaction between transition dipoles or magnetic dipoles across distance.",
+    "related": ["exciton", "superradiance"]
+  },
+  {
+    "term": "Dose-response curve",
+    "definition": "A relationship between exposure level and biological or clinical effect.",
+    "related": ["translation", "therapy"]
+  },
+  {
+    "term": "Dosimetry",
+    "definition": "Quantification of delivered radiation, light, magnetic, or drug exposure.",
+    "related": ["PDT", "BNCT"]
+  },
+  {
+    "term": "Electron donor",
+    "definition": "A molecular site that supplies an electron in a transfer reaction.",
+    "related": ["Marcus theory", "redox"]
+  },
+  {
+    "term": "Electron acceptor",
+    "definition": "A molecular site that receives an electron in a transfer reaction.",
+    "related": ["Marcus theory", "redox"]
+  },
+  {
+    "term": "Electron spin resonance",
+    "definition": "Spectroscopy that detects unpaired electron spins in a magnetic field.",
+    "related": ["spin chemistry", "radical"]
+  },
+  {
+    "term": "Electron tunneling",
+    "definition": "Quantum transfer of an electron through a classically forbidden barrier.",
+    "related": ["mitochondria", "Marcus theory"]
+  },
+  {
+    "term": "Energy gap law",
+    "definition": "A rule linking nonradiative transition rates to electronic energy gaps.",
+    "related": ["photochemistry", "vibrations"]
+  },
+  {
+    "term": "Ensemble average",
+    "definition": "An average over many systems or conformations rather than a single trajectory.",
+    "related": ["simulation", "spectroscopy"]
+  },
+  {
+    "term": "Excited state",
+    "definition": "A molecular state with higher electronic, vibrational, or spin energy than the ground state.",
+    "related": ["photochemistry", "PDT"]
+  },
+  {
+    "term": "Exciton",
+    "definition": "A delocalized electronic excitation shared across coupled chromophores.",
+    "related": ["coherence", "ENAQT"]
+  },
+  {
+    "term": "Fermi golden rule",
+    "definition": "A perturbative expression for transition rates between quantum states.",
+    "related": ["spectroscopy", "electron transfer"]
+  },
+  {
+    "term": "Finite-element model",
+    "definition": "A numerical method for solving field distributions in complex geometries.",
+    "related": ["TMS", "dosimetry"]
+  },
+  {
+    "term": "Flavin adenine dinucleotide",
+    "definition": "A redox-active cofactor involved in photochemistry and electron transfer.",
+    "related": ["cryptochrome", "radical pair"]
+  },
+  {
+    "term": "Fluence",
+    "definition": "Optical energy delivered per unit area.",
+    "related": ["PDT", "photobiomodulation"]
+  },
+  {
+    "term": "Fluorescence lifetime",
+    "definition": "The average time a molecule remains in an emitting excited state.",
+    "related": ["diagnostics", "photochemistry"]
+  },
+  {
+    "term": "Free-energy perturbation",
+    "definition": "A method for estimating binding or solvation free-energy differences.",
+    "related": ["drug design", "simulation"]
+  },
+  {
+    "term": "Gamma ray",
+    "definition": "High-energy photon emitted in nuclear or radiological processes.",
+    "related": ["BNCT", "radiation"]
+  },
+  {
+    "term": "g-factor",
+    "definition": "A dimensionless factor relating magnetic moment to angular momentum.",
+    "related": ["spin", "Zeeman effect"]
+  },
+  {
+    "term": "Glioblastoma",
+    "definition": "An aggressive brain tumor often discussed in BNCT translation.",
+    "related": ["BNCT", "oncology"]
+  },
+  {
+    "term": "Green function",
+    "definition": "A mathematical object describing response to a localized perturbation.",
+    "related": ["transport", "open systems"]
+  },
+  {
+    "term": "Ground state",
+    "definition": "The lowest-energy state of a molecule or system.",
+    "related": ["excited state", "photochemistry"]
+  },
+  {
+    "term": "Hamiltonian",
+    "definition": "The operator representing total energy and generating quantum dynamics.",
+    "related": ["spin", "open systems"]
+  },
+  {
+    "term": "HEOM",
+    "definition": "Hierarchical equations of motion for non-Markovian open quantum systems.",
+    "related": ["open systems", "coherence"]
+  },
+  {
+    "term": "Hydrogen abstraction",
+    "definition": "Removal of a hydrogen atom from a substrate, common in CYP450 chemistry.",
+    "related": ["CYP450", "KIE"]
+  },
+  {
+    "term": "Hydrogen bond",
+    "definition": "A directional interaction involving hydrogen shared between donor and acceptor groups.",
+    "related": ["DNA", "binding"]
+  },
+  {
+    "term": "Intersystem crossing",
+    "definition": "Transition between electronic states of different spin multiplicity.",
+    "related": ["PDT", "triplet state"]
+  },
+  {
+    "term": "Ion channel",
+    "definition": "A membrane protein that conducts ions and sets electrical excitability.",
+    "related": ["neurology", "electrophysiology"]
+  },
+  {
+    "term": "Isomerization",
+    "definition": "Conversion between molecular structures with the same formula.",
+    "related": ["rhodopsin", "photochemistry"]
+  },
+  {
+    "term": "Isotope effect",
+    "definition": "A physical or chemical change caused by replacing one isotope with another.",
+    "related": ["KIE", "deuteration"]
+  },
+  {
+    "term": "J-coupling",
+    "definition": "Spin-spin coupling mediated through chemical bonds.",
+    "related": ["NMR", "spin"]
+  },
+  {
+    "term": "Kasha rule",
+    "definition": "The tendency for emission to occur from the lowest excited state of a given multiplicity.",
+    "related": ["photochemistry", "fluorescence"]
+  },
+  {
+    "term": "Kramers turnover",
+    "definition": "A friction-dependent rate regime for activated barrier crossing.",
+    "related": ["enzyme kinetics", "open systems"]
+  },
+  {
+    "term": "Laser fluence",
+    "definition": "Light energy per area delivered by a laser source.",
+    "related": ["PDT", "dosimetry"]
+  },
+  {
+    "term": "Ligand field",
+    "definition": "The electronic environment imposed by ligands around a metal center.",
+    "related": ["CYP450", "heme"]
+  },
+  {
+    "term": "Liouville space",
+    "definition": "A vector-space representation for density matrices and superoperators.",
+    "related": ["spin dynamics", "open systems"]
+  },
+  {
+    "term": "Magnetic field gradient",
+    "definition": "A spatial variation in magnetic field used for MRI encoding.",
+    "related": ["MRI", "diagnostics"]
+  },
+  {
+    "term": "Magnetophosphene",
+    "definition": "A visual percept induced by magnetic stimulation.",
+    "related": ["TMS", "ophthalmology"]
+  },
+  {
+    "term": "Markov approximation",
+    "definition": "An approximation where the environment has negligible memory.",
+    "related": ["Lindblad equation", "open systems"]
+  },
+  {
+    "term": "Master equation",
+    "definition": "An equation governing time evolution of a probability or density matrix.",
+    "related": ["open systems", "Lindblad equation"]
+  },
+  {
+    "term": "MEG",
+    "definition": "Magnetoencephalography, a method for recording brain magnetic fields.",
+    "related": ["diagnostics", "magnetic EEG"]
+  },
+  {
+    "term": "Microdosimetry",
+    "definition": "Dosimetry at cellular or subcellular length scales.",
+    "related": ["BNCT", "radiobiology"]
+  },
+  {
+    "term": "Microtubule",
+    "definition": "A cytoskeletal polymer implicated in controversial quantum consciousness proposals.",
+    "related": ["Orch OR", "decoherence"]
+  },
+  {
+    "term": "Molecular dynamics",
+    "definition": "Simulation of atomic trajectories under a force field or quantum-derived forces.",
+    "related": ["QM/MM", "sampling"]
+  },
+  {
+    "term": "Monte Carlo transport",
+    "definition": "Stochastic simulation of particles moving and interacting through matter.",
+    "related": ["BNCT", "radiation"]
+  },
+  {
+    "term": "NADPH oxidase",
+    "definition": "An enzyme complex that transfers electrons to oxygen during immune ROS production.",
+    "related": ["immunology", "ROS"]
+  },
+  {
+    "term": "Neutron flux",
+    "definition": "The number of neutrons crossing a unit area per unit time.",
+    "related": ["BNCT", "dosimetry"]
+  },
+  {
+    "term": "Nitric oxide",
+    "definition": "A signaling molecule that can affect vascular tone, mitochondria, and photobiomodulation claims.",
+    "related": ["photobiomodulation", "redox"]
+  },
+  {
+    "term": "Non-Markovian dynamics",
+    "definition": "Open-system dynamics where environmental memory affects system evolution.",
+    "related": ["HEOM", "open systems"]
+  },
+  {
+    "term": "Nuclear spin",
+    "definition": "Intrinsic angular momentum of an atomic nucleus.",
+    "related": ["MRI", "Posner"]
+  },
+  {
+    "term": "NV center",
+    "definition": "A nitrogen-vacancy defect in diamond used as a quantum magnetic sensor.",
+    "related": ["diagnostics", "diamond magnetometry"]
+  },
+  {
+    "term": "Optical window",
+    "definition": "A wavelength range where tissue absorption and scattering allow deeper light penetration.",
+    "related": ["photobiomodulation", "PDT"]
+  },
+  {
+    "term": "Oxygen quenching",
+    "definition": "Energy transfer from a triplet photosensitizer to oxygen or loss through competing pathways.",
+    "related": ["singlet oxygen", "PDT"]
+  },
+  {
+    "term": "Path integral",
+    "definition": "A quantum formulation summing contributions over possible paths.",
+    "related": ["tunneling", "PIMD"]
+  },
+  {
+    "term": "Path-integral molecular dynamics",
+    "definition": "A simulation method approximating nuclear quantum effects through ring polymers.",
+    "related": ["tunneling", "isotope effect"]
+  },
+  {
+    "term": "PEMF",
+    "definition": "Pulsed electromagnetic field therapy.",
+    "related": ["magnetic therapy", "physical medicine"]
+  },
+  {
+    "term": "Pharmacokinetics",
+    "definition": "The study of drug absorption, distribution, metabolism, and excretion.",
+    "related": ["deuterated drug", "CYP450"]
+  },
+  {
+    "term": "Photosensitizer",
+    "definition": "A molecule that produces reactive species after light absorption.",
+    "related": ["PDT", "singlet oxygen"]
+  },
+  {
+    "term": "Polarizability",
+    "definition": "The ease with which an electron cloud is distorted by an electric field.",
+    "related": ["binding", "QM/MM"]
+  },
+  {
+    "term": "Posner molecule",
+    "definition": "A proposed calcium phosphate cluster suggested to protect nuclear spin states.",
+    "related": ["lithium", "entanglement"]
+  },
+  {
+    "term": "Potential-energy surface",
+    "definition": "A map of molecular energy as a function of nuclear coordinates.",
+    "related": ["reaction coordinate", "conical intersection"]
+  },
+  {
+    "term": "Proton-coupled electron transfer",
+    "definition": "A reaction where proton and electron movement are energetically linked.",
+    "related": ["redox", "enzyme catalysis"]
+  },
+  {
+    "term": "Proton tunneling",
+    "definition": "Quantum transfer of a proton through a barrier.",
+    "related": ["DNA", "enzyme catalysis"]
+  },
+  {
+    "term": "Quantum beat",
+    "definition": "An oscillatory signal caused by interference between quantum states.",
+    "related": ["coherence", "spectroscopy"]
+  },
+  {
+    "term": "Quantum dot",
+    "definition": "A nanoscale semiconductor structure with discrete electronic states.",
+    "related": ["diagnostics", "sensing"]
+  },
+  {
+    "term": "Quantum yield",
+    "definition": "The number of desired photochemical events per absorbed photon.",
+    "related": ["PDT", "rhodopsin"]
+  },
+  {
+    "term": "QuTiP",
+    "definition": "An open-source Python toolbox for quantum dynamics simulations.",
+    "related": ["simulation", "open systems"]
+  },
+  {
+    "term": "Radiation weighting factor",
+    "definition": "A factor reflecting biological effectiveness of a radiation type.",
+    "related": ["BNCT", "dosimetry"]
+  },
+  {
+    "term": "Radical",
+    "definition": "A molecule or atom with an unpaired electron.",
+    "related": ["ROS", "spin chemistry"]
+  },
+  {
+    "term": "Reaction coordinate",
+    "definition": "A simplified coordinate describing progress from reactants to products.",
+    "related": ["barrier", "transition state"]
+  },
+  {
+    "term": "Reactive oxygen species",
+    "definition": "Oxygen-derived reactive molecules including superoxide, hydrogen peroxide, and singlet oxygen.",
+    "related": ["ROS", "inflammation"]
+  },
+  {
+    "term": "Redfield theory",
+    "definition": "A perturbative approach to relaxation in open quantum systems.",
+    "related": ["coherence", "open systems"]
+  },
+  {
+    "term": "Redox potential",
+    "definition": "A measure of tendency to accept or donate electrons.",
+    "related": ["electron transfer", "mitochondria"]
+  },
+  {
+    "term": "Retinal",
+    "definition": "The chromophore in rhodopsin that photoisomerizes to initiate vision.",
+    "related": ["rhodopsin", "photochemistry"]
+  },
+  {
+    "term": "Retinoid cycle",
+    "definition": "The biochemical cycle regenerating visual chromophore in the retina.",
+    "related": ["ophthalmology", "retinal disease"]
+  },
+  {
+    "term": "Ring polymer",
+    "definition": "A path-integral representation of a quantum nucleus as connected replicas.",
+    "related": ["PIMD", "tunneling"]
+  },
+  {
+    "term": "ROS burst",
+    "definition": "A transient increase in reactive oxygen species production.",
+    "related": ["immunology", "cardiology"]
+  },
+  {
+    "term": "Sampling error",
+    "definition": "Model uncertainty from insufficient exploration of relevant configurations.",
+    "related": ["simulation", "drug design"]
+  },
+  {
+    "term": "Selection rule",
+    "definition": "A quantum-mechanical rule governing whether a transition is allowed.",
+    "related": ["spectroscopy", "spin"]
+  },
+  {
+    "term": "Singlet state",
+    "definition": "A spin state with paired electron spins and total spin zero.",
+    "related": ["radical pair", "PDT"]
+  },
+  {
+    "term": "Spin Hamiltonian",
+    "definition": "An energy operator describing spin interactions and magnetic-field response.",
+    "related": ["radical pair", "hyperfine"]
+  },
+  {
+    "term": "Spin lattice relaxation",
+    "definition": "Recovery of spin populations through energy exchange with the environment.",
+    "related": ["T1", "MRI"]
+  },
+  {
+    "term": "Spin orbit coupling",
+    "definition": "Interaction between spin and orbital angular momentum that enables intersystem crossing.",
+    "related": ["PDT", "photochemistry"]
+  },
+  {
+    "term": "Spin spin relaxation",
+    "definition": "Loss of transverse spin coherence.",
+    "related": ["T2", "MRI"]
+  },
+  {
+    "term": "Spin-correlated radical pair",
+    "definition": "A radical pair whose electron spins share a defined initial relationship.",
+    "related": ["cryptochrome", "spin chemistry"]
+  },
+  {
+    "term": "Stochastic Liouville equation",
+    "definition": "A formalism combining spin dynamics with stochastic environmental motion.",
+    "related": ["radical pair", "open systems"]
+  },
+  {
+    "term": "Superoxide",
+    "definition": "A one-electron reduction product of oxygen.",
+    "related": ["ROS", "immunology"]
+  },
+  {
+    "term": "Superradiance",
+    "definition": "Collective radiative enhancement from coherently coupled emitters.",
+    "related": ["tryptophan", "coherence"]
+  },
+  {
+    "term": "Surface hopping",
+    "definition": "A mixed quantum-classical method for nonadiabatic molecular dynamics.",
+    "related": ["rhodopsin", "conical intersection"]
+  },
+  {
+    "term": "System-bath coupling",
+    "definition": "The interaction linking a quantum subsystem to its environment.",
+    "related": ["open systems", "decoherence"]
+  },
+  {
+    "term": "T1",
+    "definition": "Longitudinal relaxation time for spin population recovery.",
+    "related": ["MRI", "relaxation"]
+  },
+  {
+    "term": "T2",
+    "definition": "Transverse relaxation time for spin phase coherence loss.",
+    "related": ["MRI", "dephasing"]
+  },
+  {
+    "term": "Tautomer",
+    "definition": "A structural isomer differing by proton position and bonding pattern.",
+    "related": ["DNA", "mutation"]
+  },
+  {
+    "term": "Thermal neutron",
+    "definition": "A low-energy neutron with high capture probability for boron-10.",
+    "related": ["BNCT", "cross-section"]
+  },
+  {
+    "term": "Tissue optical property",
+    "definition": "An absorption or scattering parameter controlling light propagation in tissue.",
+    "related": ["PDT", "photobiomodulation"]
+  },
+  {
+    "term": "TMS",
+    "definition": "Transcranial magnetic stimulation, a clinical neuromodulation technique.",
+    "related": ["magnetic therapy", "neurology"]
+  },
+  {
+    "term": "Transition dipole moment",
+    "definition": "A vector describing coupling between electronic states and light.",
+    "related": ["spectroscopy", "exciton"]
+  },
+  {
+    "term": "Transition state",
+    "definition": "A high-energy configuration connecting reactants and products.",
+    "related": ["enzyme kinetics", "tunneling"]
+  },
+  {
+    "term": "Triplet state",
+    "definition": "A spin state with total spin one, often important in photochemistry.",
+    "related": ["PDT", "intersystem crossing"]
+  },
+  {
+    "term": "Tryptophan",
+    "definition": "An aromatic amino acid with ultraviolet optical transitions.",
+    "related": ["superradiance", "protein"]
+  },
+  {
+    "term": "Two-dimensional spectroscopy",
+    "definition": "Ultrafast spectroscopy that correlates excitation and detection frequencies.",
+    "related": ["coherence", "photosynthesis"]
+  },
+  {
+    "term": "Ultrafast spectroscopy",
+    "definition": "Optical spectroscopy resolving femtosecond to picosecond dynamics.",
+    "related": ["rhodopsin", "coherence"]
+  },
+  {
+    "term": "Uncertainty budget",
+    "definition": "A structured accounting of measurement and model uncertainties.",
+    "related": ["evidence tier", "parameter"]
+  },
+  {
+    "term": "Vibronic coupling",
+    "definition": "Coupling between electronic and vibrational degrees of freedom.",
+    "related": ["photochemistry", "coherence"]
+  },
+  {
+    "term": "Wavefunction",
+    "definition": "A mathematical object encoding quantum amplitudes.",
+    "related": ["tunneling", "coherence"]
+  },
+  {
+    "term": "Zeeman effect",
+    "definition": "Splitting of energy levels by a magnetic field.",
+    "related": ["spin", "MRI"]
+  },
+  {
+    "term": "Zero-point energy",
+    "definition": "Residual vibrational energy present even in the lowest quantum state.",
+    "related": ["isotope effect", "deuteration"]
+  },
+  {
+    "term": "Acceptor distance",
+    "definition": "The separation between electron donor and acceptor sites.",
+    "related": ["Marcus theory", "mitochondria"]
+  },
+  {
+    "term": "Activation energy",
+    "definition": "The energy barrier associated with a chemical rate process.",
+    "related": ["Arrhenius plot", "enzyme kinetics"]
+  },
+  {
+    "term": "Adiabaticity",
+    "definition": "The degree to which a system remains on one energy surface during motion.",
+    "related": ["conical intersection", "surface hopping"]
+  },
+  {
+    "term": "Affinity maturation",
+    "definition": "Immune evolution toward higher antigen binding affinity.",
+    "related": ["immunology", "mutation"]
+  },
+  {
+    "term": "Allosteric modulation",
+    "definition": "Regulation through binding at a site distinct from the active site.",
+    "related": ["drug design", "protein dynamics"]
+  },
+  {
+    "term": "Amyloid",
+    "definition": "A protein aggregate with ordered fibrillar structure.",
+    "related": ["misfolding", "neurodegeneration"]
+  },
+  {
+    "term": "Antibody redox state",
+    "definition": "The oxidation state of antibody residues that can affect stability or binding.",
+    "related": ["immunology", "redox"]
+  },
+  {
+    "term": "Apoptosis",
+    "definition": "Programmed cell death relevant to PDT and oxidative therapies.",
+    "related": ["oncology", "ROS"]
+  },
+  {
+    "term": "Barrier width",
+    "definition": "Spatial thickness of a classically forbidden region.",
+    "related": ["WKB", "tunneling"]
+  },
+  {
+    "term": "Binding free energy",
+    "definition": "Free-energy change when a ligand associates with a target.",
+    "related": ["drug design", "FEP"]
+  },
+  {
+    "term": "Biomarker",
+    "definition": "A measurable biological indicator of state, exposure, or response.",
+    "related": ["diagnostics", "translation"]
+  },
+  {
+    "term": "Bipolar disorder",
+    "definition": "A mood disorder discussed in lithium isotope and Posner hypotheses.",
+    "related": ["lithium", "neurology"]
+  },
+  {
+    "term": "Blood-brain barrier",
+    "definition": "A selective barrier limiting molecular entry into the central nervous system.",
+    "related": ["neurology", "drug design"]
+  },
+  {
+    "term": "Catalytic rate",
+    "definition": "The turnover rate of an enzyme-catalyzed reaction.",
+    "related": ["enzyme", "KIE"]
+  },
+  {
+    "term": "Cellular redox tone",
+    "definition": "The balance of oxidizing and reducing capacity in a cell.",
+    "related": ["ROS", "immunology"]
+  },
+  {
+    "term": "Clinical translation",
+    "definition": "Movement from mechanism or model toward patient-relevant use.",
+    "related": ["evidence tier", "trial"]
+  },
+  {
+    "term": "Coarse graining",
+    "definition": "Reducing model detail to capture larger-scale behavior.",
+    "related": ["simulation", "open systems"]
+  },
+  {
+    "term": "Conformational ensemble",
+    "definition": "A collection of protein or molecular shapes populated over time.",
+    "related": ["drug design", "sampling"]
+  },
+  {
+    "term": "Counterfactual model",
+    "definition": "A model estimating what would happen under an alternative condition.",
+    "related": ["clinical evidence", "causal inference"]
+  },
+  {
+    "term": "Covalent docking",
+    "definition": "Docking that models formation of a covalent bond to a target.",
+    "related": ["drug design", "QM/MM"]
+  },
+  {
+    "term": "Cytotoxicity",
+    "definition": "Cell-damaging effect of a compound, radiation, or reactive species.",
+    "related": ["PDT", "oncology"]
+  },
+  {
+    "term": "Dark state",
+    "definition": "A state that couples weakly to light or emission.",
+    "related": ["exciton", "superradiance"]
+  },
+  {
+    "term": "Decoherence-free subspace",
+    "definition": "A subspace partially protected from selected environmental noise.",
+    "related": ["entanglement", "spin"]
+  },
+  {
+    "term": "Delivery vector",
+    "definition": "A carrier used to bring a therapeutic payload to target tissue.",
+    "related": ["BNCT", "drug delivery"]
+  },
+  {
+    "term": "Detector noise",
+    "definition": "Random or systematic signal variation introduced by a detector.",
+    "related": ["diagnostics", "sensing"]
+  },
+  {
+    "term": "Diffusion coefficient",
+    "definition": "A parameter describing how quickly a molecule spreads through a medium.",
+    "related": ["oxygen transport", "PDT"]
+  },
+  {
+    "term": "DNA repair",
+    "definition": "Cellular processes correcting DNA damage and replication errors.",
+    "related": ["mutation", "oncology"]
+  },
+  {
+    "term": "Electric dipole",
+    "definition": "Separation of positive and negative charge that couples to electric fields.",
+    "related": ["spectroscopy", "transition dipole"]
+  },
+  {
+    "term": "Electromagnetic induction",
+    "definition": "Generation of electric fields by changing magnetic fields.",
+    "related": ["TMS", "magnetic therapy"]
+  },
+  {
+    "term": "Electron leak",
+    "definition": "Unintended electron escape from a redox chain to oxygen or another acceptor.",
+    "related": ["mitochondria", "ROS"]
+  },
+  {
+    "term": "Electron transfer pathway",
+    "definition": "The structural route enabling electron tunneling through a biomolecule.",
+    "related": ["protein", "Marcus theory"]
+  },
+  {
+    "term": "Electrophysiology",
+    "definition": "Measurement or modeling of biological electrical activity.",
+    "related": ["neurology", "cardiology"]
+  },
+  {
+    "term": "Enhanced sampling",
+    "definition": "Simulation methods that accelerate exploration of rare states.",
+    "related": ["free energy", "drug design"]
+  },
+  {
+    "term": "Entropy penalty",
+    "definition": "Free-energy cost from reducing configurational freedom.",
+    "related": ["binding", "drug design"]
+  },
+  {
+    "term": "Epigenetic damage",
+    "definition": "Alteration of gene regulation patterns through chemical or structural change.",
+    "related": ["aging", "oncology"]
+  },
+  {
+    "term": "Exchange interaction",
+    "definition": "Spin interaction arising from quantum exchange symmetry.",
+    "related": ["radical pair", "spin"]
+  },
+  {
+    "term": "Excited-state lifetime",
+    "definition": "Time a system remains in an excited state before decay.",
+    "related": ["photochemistry", "fluorescence"]
+  },
+  {
+    "term": "False discovery risk",
+    "definition": "Risk that an apparent finding is not reproducible or causal.",
+    "related": ["evidence tier", "statistics"]
+  },
+  {
+    "term": "Fidelity",
+    "definition": "Accuracy of copying, transformation, or state preservation.",
+    "related": ["DNA", "quantum state"]
+  },
+  {
+    "term": "Fluorophore",
+    "definition": "A molecule that emits light after excitation.",
+    "related": ["diagnostics", "spectroscopy"]
+  },
+  {
+    "term": "Force field",
+    "definition": "A classical potential model for molecular simulations.",
+    "related": ["molecular dynamics", "QM/MM"]
+  },
+  {
+    "term": "Förster resonance energy transfer",
+    "definition": "Nonradiative energy transfer between transition dipoles.",
+    "related": ["exciton", "diagnostics"]
+  },
+  {
+    "term": "Free radical",
+    "definition": "A radical species with an unpaired electron.",
+    "related": ["ROS", "spin chemistry"]
+  },
+  {
+    "term": "Genotoxicity",
+    "definition": "DNA-damaging potential of a chemical or physical exposure.",
+    "related": ["oncology", "mutation"]
+  },
+  {
+    "term": "Heme",
+    "definition": "An iron-containing cofactor involved in oxygen and electron chemistry.",
+    "related": ["CYP450", "redox"]
+  },
+  {
+    "term": "Hydration shell",
+    "definition": "Water molecules structured around a biomolecule.",
+    "related": ["DNA", "protein dynamics"]
+  },
+  {
+    "term": "Immune synapse",
+    "definition": "Contact interface between immune cells where signaling is organized.",
+    "related": ["immunology", "redox"]
+  },
+  {
+    "term": "In silico trial",
+    "definition": "A computational study mimicking selected aspects of a clinical trial.",
+    "related": ["translation", "modeling"]
+  },
+  {
+    "term": "Ionizing radiation",
+    "definition": "Radiation energetic enough to remove electrons from atoms or molecules.",
+    "related": ["BNCT", "radiobiology"]
+  },
+  {
+    "term": "Kinetic model",
+    "definition": "A rate-equation model describing time evolution of species or states.",
+    "related": ["PDT", "enzyme kinetics"]
+  },
+  {
+    "term": "Ligand residence time",
+    "definition": "Average time a ligand remains bound to its target.",
+    "related": ["drug design", "binding"]
+  },
+  {
+    "term": "Light dose",
+    "definition": "Delivered optical energy relevant to PDT and photobiomodulation.",
+    "related": ["fluence", "therapy"]
+  },
+  {
+    "term": "Longitudinal study",
+    "definition": "A study following subjects or samples over time.",
+    "related": ["clinical evidence", "aging"]
+  },
+  {
+    "term": "Magnetic susceptibility",
+    "definition": "Degree to which material responds to an applied magnetic field.",
+    "related": ["MRI", "diagnostics"]
+  },
+  {
+    "term": "Mechanistic biomarker",
+    "definition": "A biomarker tied directly to a proposed biological mechanism.",
+    "related": ["translation", "evidence tier"]
+  },
+  {
+    "term": "Metabolic stability",
+    "definition": "Resistance of a drug to enzymatic breakdown.",
+    "related": ["deuterated drug", "CYP450"]
+  },
+  {
+    "term": "Mitochondrial membrane potential",
+    "definition": "Electrochemical potential across the inner mitochondrial membrane.",
+    "related": ["mitochondria", "ROS"]
+  },
+  {
+    "term": "Mutation signature",
+    "definition": "Pattern of mutations associated with a biological process or exposure.",
+    "related": ["DNA", "oncology"]
+  },
+  {
+    "term": "Neural mass model",
+    "definition": "A population-level model of neural electrical activity.",
+    "related": ["EEG", "magnetic therapy"]
+  },
+  {
+    "term": "Noise-assisted transport",
+    "definition": "Transport improved by moderate environmental fluctuations.",
+    "related": ["ENAQT", "open systems"]
+  },
+  {
+    "term": "Oxygen diffusion",
+    "definition": "Movement of oxygen through tissue or solution.",
+    "related": ["PDT", "hypoxia"]
+  },
+  {
+    "term": "Oxidative stress",
+    "definition": "Damage or signaling imbalance from excess oxidants relative to defenses.",
+    "related": ["ROS", "aging"]
+  },
+  {
+    "term": "Parameter identifiability",
+    "definition": "Ability to infer a model parameter uniquely from available data.",
+    "related": ["simulation", "uncertainty"]
+  },
+  {
+    "term": "Pharmacodynamics",
+    "definition": "The study of drug effects on biological systems.",
+    "related": ["drug design", "clinical endpoint"]
+  },
+  {
+    "term": "Photoisomer",
+    "definition": "An isomer produced or populated by light absorption.",
+    "related": ["rhodopsin", "photochemistry"]
+  },
+  {
+    "term": "Phototoxicity",
+    "definition": "Toxicity that appears after light activation.",
+    "related": ["PDT", "safety"]
+  },
+  {
+    "term": "Population transfer",
+    "definition": "Redistribution of probability or population between quantum or chemical states.",
+    "related": ["open systems", "spectroscopy"]
+  },
+  {
+    "term": "Preclinical model",
+    "definition": "A cellular, animal, or computational model used before human trials.",
+    "related": ["translation", "evidence tier"]
+  },
+  {
+    "term": "Protein folding funnel",
+    "definition": "A landscape metaphor describing routes toward native protein structure.",
+    "related": ["misfolding", "energy landscape"]
+  },
+  {
+    "term": "Proton wire",
+    "definition": "A hydrogen-bonded chain that can support proton transfer.",
+    "related": ["tunneling", "enzyme"]
+  },
+  {
+    "term": "Quantum control",
+    "definition": "Use of fields or pulses to steer quantum-state evolution.",
+    "related": ["coherence", "photochemistry"]
+  },
+  {
+    "term": "Quantum sensor",
+    "definition": "A device using quantum states to measure a physical quantity.",
+    "related": ["NV center", "diagnostics"]
+  },
+  {
+    "term": "Rabi frequency",
+    "definition": "The oscillation frequency between two driven quantum states.",
+    "related": ["spin", "magnetic resonance"]
+  },
+  {
+    "term": "Radiobiological effectiveness",
+    "definition": "Relative biological damage produced by a radiation type or dose.",
+    "related": ["BNCT", "dosimetry"]
+  },
+  {
+    "term": "Rate constant",
+    "definition": "A proportionality constant governing reaction speed.",
+    "related": ["kinetics", "Marcus theory"]
+  },
+  {
+    "term": "Redox cycling",
+    "definition": "Repeated electron transfer that can amplify ROS production.",
+    "related": ["ROS", "oncology"]
+  },
+  {
+    "term": "Relaxation pathway",
+    "definition": "A route by which an excited or spin-polarized state loses energy or phase.",
+    "related": ["MRI", "photochemistry"]
+  },
+  {
+    "term": "Replication fork",
+    "definition": "The molecular structure where DNA is copied.",
+    "related": ["DNA", "mutation"]
+  },
+  {
+    "term": "Resonance",
+    "definition": "Enhanced response when a driving frequency matches a system frequency.",
+    "related": ["MRI", "spectroscopy"]
+  },
+  {
+    "term": "Respiratory chain",
+    "definition": "Mitochondrial protein complexes that transfer electrons to drive ATP synthesis.",
+    "related": ["mitochondria", "electron transfer"]
+  },
+  {
+    "term": "Rhodopsin",
+    "definition": "A light-sensitive receptor protein initiating vision.",
+    "related": ["retinal", "conical intersection"]
+  },
+  {
+    "term": "Risk ratio",
+    "definition": "A comparison of event probability between groups.",
+    "related": ["clinical evidence", "trial"]
+  },
+  {
+    "term": "Schrodinger equation",
+    "definition": "The central equation for quantum-state evolution.",
+    "related": ["wavefunction", "Hamiltonian"]
+  },
+  {
+    "term": "Signal-to-noise ratio",
+    "definition": "Strength of a signal relative to background noise.",
+    "related": ["diagnostics", "sensing"]
+  },
+  {
+    "term": "Spin echo",
+    "definition": "A pulse sequence that refocuses spin dephasing.",
+    "related": ["MRI", "T2"]
+  },
+  {
+    "term": "Spin multiplicity",
+    "definition": "The number of spin states associated with total spin.",
+    "related": ["singlet state", "triplet state"]
+  },
+  {
+    "term": "Spin selectivity",
+    "definition": "Dependence of reaction outcome on spin state.",
+    "related": ["radical pair", "ROS"]
+  },
+  {
+    "term": "Spin-crossover",
+    "definition": "Switching between spin states in a metal complex.",
+    "related": ["heme", "photochemistry"]
+  },
+  {
+    "term": "Standard care",
+    "definition": "The accepted clinical treatment or diagnostic path for a condition.",
+    "related": ["translation", "evidence tier"]
+  },
+  {
+    "term": "State vector",
+    "definition": "A vector representation of a pure quantum state.",
+    "related": ["wavefunction", "Hamiltonian"]
+  },
+  {
+    "term": "Structure-activity relationship",
+    "definition": "Relationship between chemical structure and biological activity.",
+    "related": ["drug design", "pharmacology"]
+  },
+  {
+    "term": "Substrate channeling",
+    "definition": "Direct transfer of intermediates between active sites.",
+    "related": ["enzyme", "metabolism"]
+  },
+  {
+    "term": "Superexchange",
+    "definition": "Electron-transfer coupling mediated through intervening bonds or states.",
+    "related": ["electron transfer", "protein"]
+  },
+  {
+    "term": "Therapeutic index",
+    "definition": "A measure of separation between effective and toxic exposures.",
+    "related": ["therapy", "safety"]
+  },
+  {
+    "term": "Thermal activation",
+    "definition": "Barrier crossing enabled by thermal energy.",
+    "related": ["Arrhenius plot", "tunneling"]
+  },
+  {
+    "term": "Time-dependent DFT",
+    "definition": "A DFT extension used to estimate excited-state properties.",
+    "related": ["photochemistry", "drug design"]
+  },
+  {
+    "term": "Triplet quantum yield",
+    "definition": "Fraction of absorbed photons producing a triplet excited state.",
+    "related": ["PDT", "intersystem crossing"]
+  },
+  {
+    "term": "Tumor hypoxia",
+    "definition": "Low oxygen concentration in tumor tissue that can limit oxygen-dependent therapies.",
+    "related": ["PDT", "oncology"]
+  },
+  {
+    "term": "Unpaired electron",
+    "definition": "An electron not spin-paired with another electron in the same orbital.",
+    "related": ["radical", "spin"]
+  },
+  {
+    "term": "Validation cohort",
+    "definition": "Independent data used to test whether a model or biomarker generalizes.",
+    "related": ["diagnostics", "clinical evidence"]
+  },
+  {
+    "term": "Vibrational mode",
+    "definition": "A pattern of nuclear motion in a molecule.",
+    "related": ["spectroscopy", "zero-point energy"]
+  },
+  {
+    "term": "Weak magnetic field effect",
+    "definition": "A biological or chemical response to magnetic fields too weak for classical heating or induction explanations.",
+    "related": ["radical pair", "spin chemistry"]
+  },
+  {
+    "term": "Xenobiotic metabolism",
+    "definition": "Biochemical processing of foreign compounds including drugs.",
+    "related": ["CYP450", "pharmacology"]
+  },
+  {
+    "term": "Yield anisotropy",
+    "definition": "Direction-dependent product yield in a spin-sensitive reaction.",
+    "related": ["hyperfine compass", "radical pair"]
+  },
+  {
+    "term": "Zeno effect",
+    "definition": "Suppression of state evolution through frequent measurement or strong monitoring.",
+    "related": ["open systems", "quantum measurement"]
+  }
+]

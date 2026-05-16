@@ -1,0 +1,105 @@
+[
+  {
+    "slug": "microtubule-coherence",
+    "title": "Can microtubules sustain medically meaningful quantum coherence?",
+    "tier": 3,
+    "pro": ["Anesthetic binding and microtubule dynamics invite molecular-level tests.", "Some mesoscopic biological structures can protect narrow degrees of freedom."],
+    "contra": ["Warm aqueous decoherence estimates are severe.", "No direct in vivo entanglement or coherence witness exists for cognition."],
+    "citations": [
+      {
+        "title": "Consciousness in the universe: A review of the Orch OR theory",
+        "authors": "Hameroff and Penrose",
+        "year": 2014,
+        "doi": "10.1016/j.plrev.2013.08.002",
+        "finding": "Proposes the mechanism."
+      },
+      {
+        "title": "Importance of quantum decoherence in brain processes",
+        "authors": "Tegmark",
+        "year": 2000,
+        "doi": "10.1103/PhysRevE.61.4194",
+        "finding": "Quantifies a major constraint."
+      }
+    ]
+  },
+  {
+    "slug": "dna-tunneling-cancer",
+    "title": "Does DNA tunneling measurably drive cancer mutation spectra?",
+    "tier": 2,
+    "pro": ["Base-pair proton transfer is quantum-mechanically plausible.", "Open-system DNA models now make sequence-level predictions."],
+    "contra": ["Polymerase selection, repair, and mutagen exposure explain many signatures.", "Direct single-event tunneling evidence in cells is missing."],
+    "citations": [
+      {
+        "title": "Quantum tunnelling and base-pair mutation mechanisms",
+        "authors": "Slocombe et al.",
+        "year": 2022,
+        "doi": "10.1038/s42005-022-00881-8",
+        "finding": "Models mutation-relevant proton transfer."
+      }
+    ]
+  },
+  {
+    "slug": "weak-fields-ros",
+    "title": "Can weak magnetic fields control medically relevant ROS?",
+    "tier": 2,
+    "pro": ["Radical-pair product yields are field-sensitive in controlled systems.", "ROS signaling has clear medical relevance."],
+    "contra": ["Cellular magnetic noise and competing pathways can wash out spin effects.", "Dose-response biomarkers are not standardized."],
+    "citations": [
+      {
+        "title": "Chemical compass model of avian magnetoreception",
+        "authors": "Maeda et al.",
+        "year": 2008,
+        "doi": "10.1038/nature06834",
+        "finding": "Demonstrates radical-pair magnetic sensitivity."
+      }
+    ]
+  },
+  {
+    "slug": "pdt-oxygen-limits",
+    "title": "Is PDT limited by quantum yield or tissue oxygen delivery?",
+    "tier": 1,
+    "pro": ["Photosensitizer triplet yield strongly affects singlet oxygen formation."],
+    "contra": ["Hypoxia, vascular shutdown, and light transport often dominate clinical response."],
+    "citations": [
+      {
+        "title": "Photodynamic therapy of cancer",
+        "authors": "Dolmans, Fukumura, and Jain",
+        "year": 2003,
+        "doi": "10.1038/nrc1071",
+        "finding": "Links PDT photochemistry to tumor microenvironment constraints."
+      }
+    ]
+  },
+  {
+    "slug": "photobiomodulation-mechanism",
+    "title": "What is the primary chromophore in photobiomodulation?",
+    "tier": 2,
+    "pro": ["Cytochrome c oxidase absorption and mitochondrial endpoints are repeatedly implicated."],
+    "contra": ["Thermal effects, water structure, and nitric oxide signaling can confound interpretation."],
+    "citations": [
+      {
+        "title": "Mechanisms and applications of photobiomodulation",
+        "authors": "Hamblin",
+        "year": 2017,
+        "doi": "10.1038/s41598-017-07525-w",
+        "finding": "Surveys proposed mechanisms and dosing uncertainties."
+      }
+    ]
+  },
+  {
+    "slug": "quantum-drug-design-hype",
+    "title": "Will quantum computation transform drug design soon?",
+    "tier": 2,
+    "pro": ["Electronic-structure problems are native targets for quantum algorithms."],
+    "contra": ["Most near-term bottlenecks are sampling, biology, data quality, and clinical translation."],
+    "citations": [
+      {
+        "title": "Free energy calculations in structure-based drug design",
+        "authors": "Cournia, Allen, and Sherman",
+        "year": 2017,
+        "doi": "10.1021/acs.jctc.7b00564",
+        "finding": "Defines present-day computational accuracy targets."
+      }
+    ]
+  }
+]

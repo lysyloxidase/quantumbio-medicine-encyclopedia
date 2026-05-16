@@ -1,0 +1,68 @@
+[
+  {
+    "year": 1953,
+    "title": "DNA structure anchors molecular genetics",
+    "description": "Base pairing turns proton position and tautomer chemistry into medically relevant molecular questions.",
+    "tier": 1
+  },
+  {
+    "year": 1960,
+    "title": "Marcus electron-transfer theory matures",
+    "description": "Rates become computable from driving force, distance, and reorganization energy.",
+    "tier": 1
+  },
+  {
+    "year": 1977,
+    "title": "MRI gradient encoding",
+    "description": "Nuclear spin physics enters clinical imaging.",
+    "tier": 1
+  },
+  {
+    "year": 1994,
+    "title": "Rhodopsin ultrafast isomerization measured",
+    "description": "Vision becomes a flagship medical example of nonadiabatic photochemistry.",
+    "tier": 1
+  },
+  {
+    "year": 2000,
+    "title": "Brain decoherence estimates sharpen the debate",
+    "description": "Macroscopic quantum-consciousness models face a quantitative constraint.",
+    "tier": 3
+  },
+  {
+    "year": 2007,
+    "title": "Photosynthetic coherence reported",
+    "description": "Two-dimensional spectroscopy gives quantum biology a modern experimental landmark.",
+    "tier": 2
+  },
+  {
+    "year": 2008,
+    "title": "Radical-pair magnetic sensitivity demonstrated",
+    "description": "Spin-selective yields become measurable in a cryptochrome-like system.",
+    "tier": 1
+  },
+  {
+    "year": 2014,
+    "title": "Orch OR review renews anesthesia claims",
+    "description": "Microtubule quantum models re-enter the medical consciousness debate.",
+    "tier": 3
+  },
+  {
+    "year": 2017,
+    "title": "Deuterated drugs reach clinical practice",
+    "description": "Isotope effects become a practical medicinal chemistry lever.",
+    "tier": 1
+  },
+  {
+    "year": 2022,
+    "title": "Open-system DNA proton-transfer models advance",
+    "description": "DNA tunneling claims become more explicitly testable.",
+    "tier": 2
+  },
+  {
+    "year": 2026,
+    "title": "QuantumBio medicine evidence triage",
+    "description": "Clinical, preclinical, and speculative claims are separated by tiered evidence.",
+    "tier": 1
+  }
+]
